@@ -745,3 +745,7 @@ html.notes-off .post-notes { display: none; }
 .empty-ring { display: inline-flex; align-items: center; justify-content: center; width: 62px; height: 62px; border: 2px solid currentColor; border-radius: 50%; }
 .empty h2 { margin: 18px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -.2px; }
 .pill[hidden] { display: none; }
+
+/* Reference chip on the internal page: click to copy "post-id#slide" */
+.note.ref { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; background: #131715; color: #fff; border-color: #131715; cursor: pointer; }
+.note.ref:hover { background: #DB6A2B; border-color: #DB6A2B; }
