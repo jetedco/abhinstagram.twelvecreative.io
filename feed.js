@@ -12,7 +12,7 @@ window.FEED = {
   "avatar": "media/avatar.jpg",
   "verified": false,
   "stats": {
-   "posts": "58",
+   "posts": "62",
    "followers": "2,334",
    "following": "170"
   }
@@ -52,7 +52,7 @@ window.FEED = {
    "id": "wyn-ave-rooftop",
    "kind": "carousel",
    "thumb": "media/t/wyn-ave-rooftop.jpg",
-   "date": "2027-04-19",
+   "date": "2027-04-28",
    "location": "Wyn Ave, Wynwood Norte",
    "caption": "On the roof at Wyn Ave, November 3, 2026.\n\nAn afternoon on the roof of Wyn Ave, at 3332 NW 5th Ave in Wynwood Norte. Seven photographs.\n\nEn la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nUna tarde en la azotea de Wyn Ave, en 3332 NW 5th Ave, Wynwood Norte. Siete fotos.",
    "pinned": false,
@@ -102,7 +102,7 @@ window.FEED = {
    "id": "the-real-deal",
    "kind": "carousel",
    "thumb": "media/t/the-real-deal.jpg",
-   "date": "2027-04-16",
+   "date": "2027-04-26",
    "location": "",
    "caption": "ABH Developer Group in The Real Deal.\n\nThree articles, from the first plans for Wynwood Norte in May 2023 to the July 2026 report that the 25 apartments at Wyn 05 leased in about two months. The headlines are theirs.\n\nSource: The Real Deal.\n\nABH Developer Group en The Real Deal.\n\nTres notas, desde los primeros planes para Wynwood Norte en mayo de 2023 hasta la de julio de 2026, que cuenta que los 25 departamentos de Wyn 05 se alquilaron en unos dos meses. Los titulares son del medio.\n\nFuente: The Real Deal.",
    "pinned": false,
@@ -126,10 +126,27 @@ window.FEED = {
    ]
   },
   {
+   "id": "valentin-on-the-roof",
+   "kind": "image",
+   "thumb": "media/t/valentin-on-the-roof.jpg",
+   "date": "2027-04-23",
+   "location": "Wyn Ave, Wynwood Norte",
+   "caption": "Valentín Martínez Carbonell, Chief Operating Officer of ABH Developer Group.\n\nPhotographed on the roof at Wyn Ave, 3332 NW 5th Ave in Wynwood Norte, on November 3, 2026.\n\nValentín Martínez Carbonell, director de operaciones de ABH Developer Group.\n\nFotografiado en la azotea de Wyn Ave, 3332 NW 5th Ave, Wynwood Norte, el 3 de noviembre de 2026.",
+   "pinned": false,
+   "notes": [],
+   "slides": [
+    {
+     "src": "media/va-1-roof.jpg",
+     "kind": "image",
+     "alt": "va-1-roof"
+    }
+   ]
+  },
+  {
    "id": "hollytown-village",
    "kind": "carousel",
    "thumb": "media/t/hollytown-village.jpg",
-   "date": "2027-04-14",
+   "date": "2027-04-21",
    "location": "Hollywood, Florida",
    "caption": "Hollytown Village: the rendering, then the homes.\n\nSlide one is the rendering. The bedrooms on slides three and four were photographed on July 3, 2024. Hollytown Village is a community of 24 townhomes in two phases on Pierce Street in Hollywood, Florida, and the first phase is built.\n\nEqual Housing Opportunity.\n\nHollytown Village: primero el render, después las casas.\n\nLa primera imagen es el render. Los dormitorios de la tercera y la cuarta se fotografiaron el 3 de julio de 2024. Hollytown Village es un conjunto de 24 townhouses en dos etapas sobre Pierce Street, en Hollywood, Florida, y la primera etapa está construida.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -175,7 +192,7 @@ window.FEED = {
    "id": "alexis-fiu",
    "kind": "carousel",
    "thumb": "media/t/alexis-fiu.jpg",
-   "date": "2027-04-12",
+   "date": "2027-04-19",
    "location": "FIU Business, Miami",
    "caption": "Alexis Bogomolni serves on FIU's Hollo Real Estate Advisory Board.\n\nThe board advises the real estate program at FIU Business in Miami. Alexis, founder and CEO of ABH Developer Group, has also given a guest lecture to its students. A clip from that class is on the last slide.\n\nAlexis Bogomolni integra el Hollo Real Estate Advisory Board de FIU.\n\nEl consejo asesora al programa de real estate de FIU Business, en Miami. Alexis, fundador y CEO de ABH Developer Group, también dio una clase como invitado. En la última imagen hay un fragmento de esa clase.",
    "pinned": false,
@@ -204,7 +221,7 @@ window.FEED = {
    "id": "wyn-05",
    "kind": "carousel",
    "thumb": "media/t/wyn-05.jpg",
-   "date": "2027-04-09",
+   "date": "2027-04-16",
    "location": "Wyn 05, Wynwood Norte",
    "caption": "Wyn 05 is finished and leased.\n\n25 rental apartments at 3422 NW 5th Ave, Wynwood Norte. The Real Deal reported in July 2026 that the building was completed in December and leased in about two months. The photographs are from inside. The rendering is on the third slide.\n\nEqual Housing Opportunity.\n\nWyn 05 está terminado y alquilado.\n\n25 departamentos en alquiler en 3422 NW 5th Ave, Wynwood Norte. The Real Deal informó en julio de 2026 que el edificio se terminó en diciembre y se alquiló en unos dos meses. Las fotos son del interior. El render está en la tercera imagen.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -255,7 +272,7 @@ window.FEED = {
    "id": "where-four-stand",
    "kind": "carousel",
    "thumb": "media/t/where-four-stand.jpg",
-   "date": "2027-04-07",
+   "date": "2027-04-14",
    "location": "",
    "caption": "Where four projects stand.\n\nWyn 05 is completed and leased. Wyn Ave opened for leasing in November 2026. Casa Wyn has 24 homes on NW 31st St, and Aire Residences is on the water in Bay Harbor Islands. One slide for each.\n\nEqual Housing Opportunity.\n\nCómo están cuatro proyectos.\n\nWyn 05 está terminado y alquilado. Wyn Ave empezó a alquilarse en noviembre de 2026. Casa Wyn tiene 24 unidades sobre NW 31st St y Aire Residences está sobre el agua en Bay Harbor Islands. Una imagen para cada uno.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -294,7 +311,7 @@ window.FEED = {
    "id": "valentin-site-walk",
    "kind": "carousel",
    "thumb": "media/t/valentin-site-walk.jpg",
-   "date": "2027-04-05",
+   "date": "2027-04-12",
    "location": "Wynwood Norte",
    "caption": "A site walk with Valentín Martínez Carbonell.\n\nValentín is the Chief Operating Officer of ABH Developer Group. In this video he walks one of our buildings in Wynwood Norte from the street to the roof and explains what is being built on each floor.\n\nUna recorrida de obra con Valentín Martínez Carbonell.\n\nValentín es el Chief Operating Officer de ABH Developer Group. En este video recorre uno de nuestros edificios en Wynwood Norte, de la calle a la azotea, y cuenta qué se está construyendo en cada piso.",
    "pinned": false,
@@ -319,7 +336,7 @@ window.FEED = {
    "id": "press-wall",
    "kind": "image",
    "thumb": "media/t/press-wall.jpg",
-   "date": "2027-04-02",
+   "date": "2027-04-09",
    "location": "",
    "caption": "In the press, 2023 to 2026.\n\nTen outlets have covered our projects, or quoted, interviewed or recognized the people who lead them: The Real Deal, Commercial Observer, SFBW, PROFILEmiami, CNN, Lifestyle, the South Florida Business Journal, Connect CRE, Florida YIMBY and South Florida Agent Magazine.\n\nEn la prensa, de 2023 a 2026.\n\nDiez medios publicaron notas sobre nuestros proyectos, o citaron, entrevistaron o distinguieron a quienes los dirigen: The Real Deal, Commercial Observer, SFBW, PROFILEmiami, CNN, Lifestyle, South Florida Business Journal, Connect CRE, Florida YIMBY y South Florida Agent Magazine.",
    "pinned": false,
@@ -336,7 +353,7 @@ window.FEED = {
    "id": "casa-wyn",
    "kind": "carousel",
    "thumb": "media/t/casa-wyn.jpg",
-   "date": "2027-03-31",
+   "date": "2027-04-07",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn: the rendering, the first day and the building.\n\nSlide one is the rendering. Slide two is the groundbreaking on January 23, 2024. Slide three is the building at 355 NW 31st St today: 24 condos designed by Modis Architects.\n\nEqual Housing Opportunity.\n\nCasa Wyn: el render, el primer día y el edificio.\n\nLa primera imagen es el render. La segunda es el inicio de obra, el 23 de enero de 2024. La tercera es el edificio hoy, en 355 NW 31st St: 24 unidades diseñadas por Modis Architects.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -373,10 +390,27 @@ window.FEED = {
    ]
   },
   {
+   "id": "leaders-on-the-roof",
+   "kind": "image",
+   "thumb": "media/t/leaders-on-the-roof.jpg",
+   "date": "2027-04-05",
+   "location": "Wyn Ave, Wynwood Norte",
+   "caption": "The ABH leadership team on the roof at Wyn Ave, November 3, 2026.\n\nFrom left: Valentín Martínez Carbonell, Chief Operating Officer. Alexis Bogomolni, founder and Chief Executive Officer. Javier Potasman, Chief Financial Officer. Wyn Ave is at 3332 NW 5th Ave in Wynwood Norte.\n\nEl equipo directivo de ABH en la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nDesde la izquierda: Valentín Martínez Carbonell, director de operaciones. Alexis Bogomolni, fundador y director ejecutivo. Javier Potasman, director financiero. Wyn Ave está en 3332 NW 5th Ave, Wynwood Norte.",
+   "pinned": false,
+   "notes": [],
+   "slides": [
+    {
+     "src": "media/ld-1-roof.jpg",
+     "kind": "image",
+     "alt": "ld-1-roof"
+    }
+   ]
+  },
+  {
    "id": "casa-wyn-two-left",
    "kind": "image",
    "thumb": "media/t/casa-wyn-two-left.jpg",
-   "date": "2027-03-29",
+   "date": "2027-04-02",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Two homes are still available at Casa Wyn.\n\nStudios and one-bedrooms at 355 NW 31st St in Wynwood Norte. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos unidades disponibles en Casa Wyn.\n\nMonoambientes y departamentos de un dormitorio en 355 NW 31st St, Wynwood Norte. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -396,7 +430,7 @@ window.FEED = {
    "id": "alexis-commercial-observer",
    "kind": "carousel",
    "thumb": "media/t/alexis-commercial-observer.jpg",
-   "date": "2027-03-26",
+   "date": "2027-03-31",
    "location": "Miami",
    "caption": "Alexis Bogomolni on stage at a Commercial Observer forum.\n\nMiami, March 7, 2024. Alexis joined the affordable and workforce housing panel at the South Florida Multifamily & Mixed-Use Forum. Commercial Observer quoted him in its recap: the line is on the second slide.\n\nAlexis Bogomolni en un foro de Commercial Observer.\n\nMiami, 7 de marzo de 2024. Alexis participó del panel sobre vivienda asequible y para trabajadores en el South Florida Multifamily & Mixed-Use Forum. Commercial Observer lo citó en su resumen: la frase está en la segunda imagen.",
    "pinned": false,
@@ -420,7 +454,7 @@ window.FEED = {
    "id": "valentin-lifestyle",
    "kind": "carousel",
    "thumb": "media/t/valentin-lifestyle.jpg",
-   "date": "2027-03-24",
+   "date": "2027-03-29",
    "location": "",
    "caption": "Lifestyle Media Group profiled Valentín Martínez Carbonell.\n\nThe profile was published on April 22, 2026. It covers the projects in Wynwood Norte and Bay Harbor Islands. One line of his is on the second slide.\n\nLifestyle Media Group publicó un perfil de Valentín Martínez Carbonell.\n\nEl perfil salió el 22 de abril de 2026 y recorre los proyectos de Wynwood Norte y Bay Harbor Islands. En la segunda imagen hay una frase suya.",
    "pinned": false,
@@ -444,7 +478,7 @@ window.FEED = {
    "id": "aire-residences",
    "kind": "carousel",
    "thumb": "media/t/aire-residences.jpg",
-   "date": "2027-03-22",
+   "date": "2027-03-26",
    "location": "Bay Harbor Islands",
    "caption": "Aire Residences, Bay Harbor Islands.\n\nEight half-floor and full-floor residences with a private marina at 9700 W Bay Harbor Dr. Bartroli Architecture designed the building and MG3 Group is the general contractor. The second slide was photographed on the terrace on November 4, 2026.\n\nEqual Housing Opportunity.\n\nAire Residences, Bay Harbor Islands.\n\nOcho semipisos y pisos con marina privada en 9700 W Bay Harbor Dr. Bartroli Architecture diseñó el edificio y MG3 Group es la constructora. La segunda imagen se tomó en la terraza el 4 de noviembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -485,7 +519,7 @@ window.FEED = {
    "id": "profilemiami",
    "kind": "carousel",
    "thumb": "media/t/profilemiami.jpg",
-   "date": "2027-03-19",
+   "date": "2027-03-24",
    "location": "",
    "caption": "ABH Developer Group in PROFILEmiami.\n\nThree articles: a feature on our work in Wynwood Norte in December 2023, the groundbreaking of Wyn Ave and W35 in June 2024, and an interview with Alexis Bogomolni in January 2025. The headlines are theirs.\n\nSource: PROFILEmiami.\n\nABH Developer Group en PROFILEmiami.\n\nTres notas: un informe sobre nuestro trabajo en Wynwood Norte en diciembre de 2023, el inicio de obra de Wyn Ave y W35 en junio de 2024 y una entrevista con Alexis Bogomolni en enero de 2025. Los titulares son del medio.\n\nFuente: PROFILEmiami.",
    "pinned": false,
@@ -512,7 +546,7 @@ window.FEED = {
    "id": "wyn-01-02",
    "kind": "carousel",
    "thumb": "media/t/wyn-01-02.jpg",
-   "date": "2027-03-17",
+   "date": "2027-03-22",
    "location": "Wynwood Norte",
    "caption": "Wyn 01 and Wyn 02, Wynwood Norte.\n\nTwo rental buildings designed by Modis Architects: 51 apartments at 3333 NW 1st Ave and 45 at 401 NW 34th St. Both images are renderings.\n\nEqual Housing Opportunity.\n\nWyn 01 y Wyn 02, Wynwood Norte.\n\nDos edificios de alquiler diseñados por Modis Architects: 51 departamentos en 3333 NW 1st Ave y 45 en 401 NW 34th St. Las dos imágenes son renders.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -543,10 +577,39 @@ window.FEED = {
    ]
   },
   {
+   "id": "valentin-wyn-ave-presentation",
+   "kind": "carousel",
+   "thumb": "media/t/valentin-wyn-ave-presentation.jpg",
+   "date": "2027-03-19",
+   "location": "Wyn Ave, Wynwood Norte",
+   "caption": "Valentín Martínez Carbonell speaks on the roof at Wyn Ave, November 3, 2026.\n\nHe and Alexis Bogomolni addressed guests at 3332 NW 5th Ave in Wynwood Norte, with renderings of ABH's projects on the screen behind them.\n\nValentín Martínez Carbonell habla en la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nÉl y Alexis Bogomolni se dirigieron a los invitados en 3332 NW 5th Ave, Wynwood Norte, con renders de los proyectos de ABH en la pantalla detrás de ellos.",
+   "pinned": false,
+   "notes": [
+    "Slide 3: insert video here."
+   ],
+   "slides": [
+    {
+     "src": "media/vs-1-speaking.jpg",
+     "kind": "image",
+     "alt": "vs-1-speaking"
+    },
+    {
+     "src": "media/vs-2-presenters.jpg",
+     "kind": "image",
+     "alt": "vs-2-presenters"
+    },
+    {
+     "src": "media/vs-3-video.jpg",
+     "kind": "image",
+     "alt": "vs-3-video"
+    }
+   ]
+  },
+  {
    "id": "alexis-apogee",
    "kind": "image",
    "thumb": "media/t/alexis-apogee.jpg",
-   "date": "2027-03-15",
+   "date": "2027-03-17",
    "location": "",
    "caption": "Alexis Bogomolni is an SFBW Apogee Award honoree.\n\nSouth Florida Business & Wealth named Alexis, founder and CEO of ABH Developer Group, an Apogee honoree in the CEO category.\n\nAlexis Bogomolni fue distinguido en los Apogee Awards de SFBW.\n\nSouth Florida Business & Wealth distinguió a Alexis, fundador y CEO de ABH Developer Group, en la categoría CEO.",
    "pinned": false,
@@ -563,7 +626,7 @@ window.FEED = {
    "id": "valentin-man-of-influence",
    "kind": "carousel",
    "thumb": "media/t/valentin-man-of-influence.jpg",
-   "date": "2027-03-12",
+   "date": "2027-03-15",
    "location": "",
    "caption": "Valentín Martínez Carbonell is one of Lifestyle's Men of Influence.\n\nSFBW published the interview on April 17, 2026. The next slides carry one sentence from each of three of his answers, word for word.\n\nValentín Martínez Carbonell es uno de los Men of Influence de Lifestyle.\n\nSFBW publicó la entrevista el 17 de abril de 2026. Las imágenes siguientes llevan una oración de cada una de tres de sus respuestas, textuales y en inglés.",
    "pinned": false,
@@ -597,7 +660,7 @@ window.FEED = {
    "id": "wynwood-cea",
    "kind": "image",
    "thumb": "media/t/wynwood-cea.jpg",
-   "date": "2027-03-10",
+   "date": "2027-03-12",
    "location": "Wynwood Norte",
    "caption": "Alexis Bogomolni is a director of the Wynwood Community Enhancement Association.\n\nThe association brings together residents, property owners and local organizations in Wynwood Norte and led the neighborhood's community plan. Alexis has been on its board since 2022.\n\nAlexis Bogomolni integra el directorio de la Wynwood Community Enhancement Association.\n\nLa asociación reúne a vecinos, propietarios y organizaciones de Wynwood Norte y lideró el plan comunitario del barrio. Alexis integra su directorio desde 2022.",
    "pinned": false,
@@ -614,7 +677,7 @@ window.FEED = {
    "id": "casa-wyn-groundbreaking",
    "kind": "carousel",
    "thumb": "media/t/casa-wyn-groundbreaking.jpg",
-   "date": "2027-03-08",
+   "date": "2027-03-10",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn groundbreaking, January 23, 2024.\n\nPhotographs from the first day on site at 355 NW 31st St in Wynwood Norte. South Florida Agent Magazine covered the day.\n\nInicio de obra de Casa Wyn, 23 de enero de 2024.\n\nFotos del primer día de obra en 355 NW 31st St, Wynwood Norte. South Florida Agent Magazine cubrió la jornada.",
    "pinned": false,
@@ -658,7 +721,7 @@ window.FEED = {
    "id": "alexis-cnn",
    "kind": "carousel",
    "thumb": "media/t/alexis-cnn.jpg",
-   "date": "2027-03-05",
+   "date": "2027-03-08",
    "location": "",
    "caption": "Alexis Bogomolni on CNN This Morning.\n\nOn May 18, 2024, Alexis appeared in Champions for Change, a segment by Bill Weir about Vero Building Systems, a maker of building panels. In it he says the panels are more waterproof than traditional materials.\n\nAlexis Bogomolni en CNN This Morning.\n\nEl 18 de mayo de 2024, Alexis apareció en Champions for Change, un segmento de Bill Weir sobre Vero Building Systems, una empresa que fabrica paneles de construcción. Allí explica que los paneles resisten mejor el agua que los materiales tradicionales.",
    "pinned": false,
@@ -683,7 +746,7 @@ window.FEED = {
    "id": "wyn-ave",
    "kind": "carousel",
    "thumb": "media/t/wyn-ave.jpg",
-   "date": "2027-03-03",
+   "date": "2027-03-05",
    "location": "Wyn Ave, Wynwood Norte",
    "caption": "Wyn Ave: the rendering, the roof and the facts.\n\n45 rental apartments over five retail spaces at 3332 NW 5th Ave, designed by Modis Architects and built by MG3 Group. The building broke ground in May 2024 and opened for leasing in November 2026. The second slide was photographed on the roof on November 3, 2026.\n\nEqual Housing Opportunity.\n\nWyn Ave: el render, la azotea y los datos.\n\n45 departamentos en alquiler sobre cinco locales en 3332 NW 5th Ave, con diseño de Modis Architects y construcción de MG3 Group. La obra empezó en mayo de 2024 y el edificio empezó a alquilarse en noviembre de 2026. La segunda imagen se tomó en la azotea el 3 de noviembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -729,7 +792,7 @@ window.FEED = {
    "id": "team",
    "kind": "carousel",
    "thumb": "media/t/team.jpg",
-   "date": "2027-03-01",
+   "date": "2027-03-03",
    "location": "Wynwood, Miami",
    "caption": "The ABH leadership team.\n\nAlexis Bogomolni is the founder and CEO. Valentín Martínez Carbonell is the Chief Operating Officer. Javier Potasman is the Chief Financial Officer. The office is in Wynwood, Miami.\n\nEl equipo que dirige ABH.\n\nAlexis Bogomolni es el fundador y CEO. Valentín Martínez Carbonell es el Chief Operating Officer. Javier Potasman es el Chief Financial Officer. La oficina está en Wynwood, Miami.",
    "pinned": false,
@@ -766,7 +829,7 @@ window.FEED = {
    "id": "office",
    "kind": "carousel",
    "thumb": "media/t/office.jpg",
-   "date": "2027-02-26",
+   "date": "2027-03-01",
    "location": "Wynwood, Miami",
    "caption": "At the ABH office in Wynwood.\n\nThree photographs from a working session: a rendering on one screen, a parcel map on another and notes by hand.\n\nEn la oficina de ABH en Wynwood.\n\nTres fotos de una reunión de trabajo: un render en una pantalla, un plano de lotes en otra y notas a mano.",
    "pinned": false,
@@ -795,7 +858,7 @@ window.FEED = {
    "id": "built-with",
    "kind": "carousel",
    "thumb": "media/t/built-with.jpg",
-   "date": "2027-02-24",
+   "date": "2027-02-26",
    "location": "",
    "caption": "The firms we build with.\n\nModis Architects designed Casa Wyn, Wyn Ave and W35 in Wynwood Norte. MG3 Group is the general contractor on Aire Residences, Wyn Ave and W35. Bartroli Architecture designed Aire Residences in Bay Harbor Islands.\n\nLos estudios y empresas con los que construimos.\n\nModis Architects diseñó Casa Wyn, Wyn Ave y W35, en Wynwood Norte. MG3 Group es la constructora de Aire Residences, Wyn Ave y W35. Bartroli Architecture diseñó Aire Residences, en Bay Harbor Islands.",
    "pinned": false,
@@ -822,7 +885,7 @@ window.FEED = {
    "id": "w35",
    "kind": "carousel",
    "thumb": "media/t/w35.jpg",
-   "date": "2027-02-22",
+   "date": "2027-02-24",
    "location": "Wynwood Norte",
    "caption": "W35, Wynwood Norte.\n\nA five-story rental building with 24 apartments and ground floor office space at 319 NW 35th St, designed by Modis Architects and built by MG3 Group. It broke ground in May 2024. The image is a rendering.\n\nEqual Housing Opportunity.\n\nW35, Wynwood Norte.\n\nUn edificio de alquiler de cinco pisos, con 24 departamentos y oficinas en planta baja, en 319 NW 35th St. Diseño de Modis Architects y construcción de MG3 Group. La obra empezó en mayo de 2024. La imagen es un render.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
@@ -844,6 +907,28 @@ window.FEED = {
      "src": "media/w35-3-press.jpg",
      "kind": "image",
      "alt": "w35-3-press"
+    }
+   ]
+  },
+  {
+   "id": "javier-potasman",
+   "kind": "carousel",
+   "thumb": "media/t/javier-potasman.jpg",
+   "date": "2027-02-22",
+   "location": "Wyn Ave, Wynwood Norte",
+   "caption": "Javier Potasman, Chief Financial Officer of ABH Developer Group, with founder and CEO Alexis Bogomolni.\n\nPhotographed on the roof at Wyn Ave, 3332 NW 5th Ave in Wynwood Norte, on November 3, 2026.\n\nJavier Potasman, director financiero de ABH Developer Group, con Alexis Bogomolni, fundador y director ejecutivo.\n\nFotografiados en la azotea de Wyn Ave, 3332 NW 5th Ave, Wynwood Norte, el 3 de noviembre de 2026.",
+   "pinned": false,
+   "notes": [],
+   "slides": [
+    {
+     "src": "media/jp-1-roof.jpg",
+     "kind": "image",
+     "alt": "jp-1-roof"
+    },
+    {
+     "src": "media/jp-2-roof.jpg",
+     "kind": "image",
+     "alt": "jp-2-roof"
     }
    ]
   },
