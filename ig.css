@@ -739,3 +739,9 @@ html.notes-off .post-notes { display: none; }
     scroll-behavior: auto !important;
   }
 }
+
+/* An account before its first post (the presentation page starts like this) */
+.empty { grid-column: 1 / -1; padding: 64px 24px 96px; text-align: center; color: var(--text); }
+.empty-ring { display: inline-flex; align-items: center; justify-content: center; width: 62px; height: 62px; border: 2px solid currentColor; border-radius: 50%; }
+.empty h2 { margin: 18px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -.2px; }
+.pill[hidden] { display: none; }

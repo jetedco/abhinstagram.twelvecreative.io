@@ -26,6 +26,7 @@
   var WIDE = window.matchMedia('(min-width: 736px)');            // same breakpoint as ig.css
   var CALM = window.matchMedia('(prefers-reduced-motion: reduce)');
   var NOTES_KEY = 'ig-preview-notes';
+  var PRESENT = !!(FEED && FEED.mode === 'present');   // the client's page: no reviewer notes, no pill
 
   var profile = (FEED && FEED.profile) || {};
   var posts = (FEED && Array.isArray(FEED.posts) ? FEED.posts : []).filter(function (p) {
@@ -153,7 +154,7 @@
     var stats = profile.stats || {};
     var i;
 
-    doc.title = (name ? name + ' (@' + handle + ')' : '@' + handle) + ' · Preview';
+    doc.title = (name ? name + ' (@' + handle + ')' : '@' + handle) + (PRESENT ? '' : ' · Preview');
 
     fill('handle', handle);
     var ticks = doc.querySelectorAll('[data-f="verified"]');
@@ -221,6 +222,11 @@
       frag.appendChild(tile);
     });
     grid.appendChild(frag);
+    if (!posts.length) {                                 // an account before its first post
+      var empty = el('div', 'empty');
+      empty.innerHTML = '<span class="empty-ring"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.7l1.3-2h7l1.3 2h1.7A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.500 20h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/></svg></span><h2>No Posts Yet</h2>';
+      grid.appendChild(empty);
+    }
 
     grid.addEventListener('click', function (e) {
       var tile = e.target.closest ? e.target.closest('.tile') : null;
@@ -741,7 +747,13 @@
   fillProfile();
   buildHighlights();
   buildGrid();
-  initNotes();
+  if (PRESENT) {
+    root.classList.add('notes-off');
+    var pillEl = doc.getElementById('pill');
+    if (pillEl) pillEl.hidden = true;
+  } else {
+    initNotes();
+  }
 
   window.addEventListener('popstate', route);
   window.addEventListener('hashchange', route);
