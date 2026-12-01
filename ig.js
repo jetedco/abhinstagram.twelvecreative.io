@@ -279,29 +279,29 @@
     if (post.location) who.appendChild(el('div', 'post-loc', post.location));
     head.appendChild(avatar());
     head.appendChild(who);
+    if (!PRESENT) {                                        // internal page: a button that copies "post-id#slide" to paste into a message
+      var ref = el('button', 'ref-btn', 'Copy ref');
+      ref.type = 'button';
+      ref.title = post.id;
+      ref.addEventListener('click', function (e) {
+        e.preventDefault(); e.stopPropagation();
+        var c = art.querySelector('.counter');
+        var n = c && c.textContent ? parseInt(c.textContent, 10) : 0;
+        var text = post.id + (slides.length > 1 && n ? '#' + n : '');
+        var done = function () { ref.textContent = 'Copied ' + text; ref.classList.add('is-done'); setTimeout(function () { ref.textContent = 'Copy ref'; ref.classList.remove('is-done'); }, 1800); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy this reference', text); });
+        } else { window.prompt('Copy this reference', text); }
+      });
+      head.appendChild(ref);
+    }
     head.appendChild(wrap('span', 'post-more', icon('dots')));
     art.appendChild(head);
 
     /* reviewer notes */
     var notes = (Array.isArray(post.notes) ? post.notes : []).filter(Boolean);
-    if (notes.length || !PRESENT) {
+    if (notes.length) {
       var box = el('div', 'post-notes');
-      if (!PRESENT) {                                      // a short reference to paste into a message: post id, and the slide in view
-        var ref = el('button', 'note ref', post.id);
-        ref.type = 'button';
-        ref.title = 'Copy a reference to this post and slide';
-        ref.addEventListener('click', function (e) {
-          e.preventDefault(); e.stopPropagation();
-          var c = art.querySelector('.counter');
-          var n = c && c.textContent ? parseInt(c.textContent, 10) : 0;
-          var text = post.id + (slides.length > 1 && n ? '#' + n : '');
-          var done = function () { ref.textContent = 'Copied: ' + text; setTimeout(function () { ref.textContent = post.id; }, 1400); };
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy this reference', text); });
-          } else { window.prompt('Copy this reference', text); }
-        });
-        box.appendChild(ref);
-      }
       notes.forEach(function (n) { box.appendChild(el('div', 'note', 'Note: ' + n)); });
       art.appendChild(box);
     }
