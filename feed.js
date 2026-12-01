@@ -54,7 +54,7 @@ window.FEED = {
    "thumb": "media/t/wyn-ave-rooftop.jpg",
    "date": "2027-04-28",
    "location": "Wyn Ave, Wynwood Norte",
-   "caption": "On the roof at Wyn Ave, November 3, 2026.\n\nAn afternoon on the roof of Wyn Ave, at 3332 NW 5th Ave in Wynwood Norte. Seven photographs.\n\nEn la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nUna tarde en la azotea de Wyn Ave, en 3332 NW 5th Ave, Wynwood Norte. Siete fotos.",
+   "caption": "On the roof at Wyn Ave, November 3, 2026.\n\nAn afternoon on the roof of Wyn Ave, at 3332 NW 5th Ave in Wynwood Norte. Three photographs.\n\nEn la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nUna tarde en la azotea de Wyn Ave, en 3332 NW 5th Ave, Wynwood Norte. Tres fotos.",
    "pinned": false,
    "notes": [
     "Names of the people in these photographs to confirm",
@@ -62,29 +62,9 @@ window.FEED = {
    ],
    "slides": [
     {
-     "src": "media/g11-conversation.jpg",
-     "kind": "image",
-     "alt": "g11-conversation"
-    },
-    {
-     "src": "media/g10-white-palms.jpg",
-     "kind": "image",
-     "alt": "g10-white-palms"
-    },
-    {
-     "src": "media/ev-wa-presenters.jpg",
-     "kind": "image",
-     "alt": "ev-wa-presenters"
-    },
-    {
      "src": "media/ev-wa-two-talk.jpg",
      "kind": "image",
      "alt": "ev-wa-two-talk"
-    },
-    {
-     "src": "media/ev-wa-huddle.jpg",
-     "kind": "image",
-     "alt": "ev-wa-huddle"
     },
     {
      "src": "media/ev-wa-five-rail.jpg",
@@ -92,9 +72,9 @@ window.FEED = {
      "alt": "ev-wa-five-rail"
     },
     {
-     "src": "media/ev-wa-three-palms.jpg",
+     "src": "media/ev-wa-huddle.jpg",
      "kind": "image",
-     "alt": "ev-wa-three-palms"
+     "alt": "ev-wa-huddle"
     }
    ]
   },
@@ -180,11 +160,6 @@ window.FEED = {
      "src": "media/hv-5-facts.jpg",
      "kind": "image",
      "alt": "hv-5-facts"
-    },
-    {
-     "src": "media/e01-hollytown-delivered.jpg",
-     "kind": "image",
-     "alt": "e01-hollytown-delivered"
     }
    ]
   },
@@ -480,7 +455,7 @@ window.FEED = {
    "thumb": "media/t/aire-residences.jpg",
    "date": "2027-03-26",
    "location": "Bay Harbor Islands",
-   "caption": "Aire Residences, Bay Harbor Islands.\n\nEight half-floor and full-floor residences with a private marina at 9700 W Bay Harbor Dr. Bartroli Architecture designed the building and MG3 Group is the general contractor. The second slide was photographed on the terrace on November 4, 2026.\n\nEqual Housing Opportunity.\n\nAire Residences, Bay Harbor Islands.\n\nOcho semipisos y pisos con marina privada en 9700 W Bay Harbor Dr. Bartroli Architecture diseñó el edificio y MG3 Group es la constructora. La segunda imagen se tomó en la terraza el 4 de noviembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "caption": "Aire Residences, Bay Harbor Islands.\n\nEight half-floor and full-floor residences with a private marina at 9700 W Bay Harbor Dr. Bartroli Architecture designed the building and MG3 Group is the general contractor. The second and third slides were photographed on the terrace on November 4, 2026.\n\nEqual Housing Opportunity.\n\nAire Residences, Bay Harbor Islands.\n\nOcho semipisos y pisos con marina privada en 9700 W Bay Harbor Dr. Bartroli Architecture diseñó el edificio y MG3 Group es la constructora. La segunda y la tercera imagen se tomaron en la terraza el 4 de noviembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
     "Slide 4: missing photo, placeholder for now.",
@@ -499,9 +474,9 @@ window.FEED = {
      "alt": "ev-ai-two-back"
     },
     {
-     "src": "media/ev-ai-group.jpg",
+     "src": "media/ev-ai-two-dark.jpg",
      "kind": "image",
-     "alt": "ev-ai-group"
+     "alt": "ev-ai-two-dark"
     },
     {
      "src": "media/ar-3-exterior.jpg",
@@ -706,11 +681,6 @@ window.FEED = {
      "alt": "g09-shovels-sand"
     },
     {
-     "src": "media/ev-cw-crowd.jpg",
-     "kind": "image",
-     "alt": "ev-cw-crowd"
-    },
-    {
      "src": "media/cwg-6-press.jpg",
      "kind": "image",
      "alt": "cwg-6-press"
@@ -762,9 +732,9 @@ window.FEED = {
      "alt": "wa-1-render"
     },
     {
-     "src": "media/g06-at-the-rail.jpg",
+     "src": "media/ev-wa-three-palms.jpg",
      "kind": "image",
-     "alt": "g06-at-the-rail"
+     "alt": "ev-wa-three-palms"
     },
     {
      "src": "media/wa-3-street.jpg",
@@ -1587,10 +1557,11 @@ window.FEED = {
    "thumb": "media/t/wyn-ave-roof-single.jpg",
    "date": "2026-12-09",
    "location": "Wyn Ave, Wynwood Norte",
-   "caption": "On the roof at Wyn Ave, November 3, 2026.\n\nAn afternoon on the roof of Wyn Ave, at 3332 NW 5th Ave in Wynwood Norte.\n\nEn la azotea de Wyn Ave, el 3 de noviembre de 2026.\n\nUna tarde en la azotea de Wyn Ave, en 3332 NW 5th Ave, Wynwood Norte.",
+   "caption": "The Wynwood Norte map at Wyn Ave, November 3, 2026.\n\nAn aerial view of the neighborhood with ABH's projects marked on it, on display at 3332 NW 5th Ave.\n\nEl mapa de Wynwood Norte en Wyn Ave, el 3 de noviembre de 2026.\n\nUna vista aérea del barrio con los proyectos de ABH señalados, expuesta en 3332 NW 5th Ave.",
    "pinned": false,
    "notes": [
-    "Names to confirm"
+    "Name of the guest to confirm",
+    "Needs sign-off before posting"
    ],
    "slides": [
     {
