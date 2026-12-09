@@ -33,9 +33,14 @@
 
   /* list */
   .list { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+  .glabel { margin: 26px 16px 8px; color: var(--sub); font-size: 13px; letter-spacing: .02em; text-transform: uppercase; }
+  .glabel:first-child { margin-top: 0; }
   .item + .item { border-top: 1px solid var(--line); }
   .head { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 16px; text-align: left; }
-  .head .name { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head .tw { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; }
+  .head .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head .where { color: var(--sub); font-size: 13px; line-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-height: 0; opacity: 0; transition: max-height .25s ease, opacity .25s ease; }
+  .item.open .head .where { max-height: 18px; opacity: 1; }
   .head .stage { flex: none; color: var(--sub); font-size: 15px; display: inline-flex; align-items: center; gap: 6px; }
   .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sub); opacity: .55; }
   .dot.go { background: var(--ok); opacity: 1; } .dot.work { background: var(--accent); opacity: 1; }
@@ -44,8 +49,7 @@
   .fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .28s ease; }
   .item.open .fold { grid-template-rows: 1fr; }
   .fold > div { overflow: hidden; }
-  .body { padding: 0 16px 16px; }
-  .where { margin: -6px 0 12px; color: var(--sub); font-size: 13px; }
+  .body { padding: 4px 16px 16px; }
 
   /* segmented control */
   .seg { display: grid; grid-template-columns: repeat(4, 1fr); padding: 2px; border-radius: 9px; background: var(--fill); }
@@ -109,12 +113,12 @@
   </div>
   <main>
     <h1>Projects</h1>
-    <div class="list" id="list"></div>
+    <div id="list"></div>
     <p class="note" id="note"></p>
   </main>
 </div>
 
-<script src="projects-data.js?v=20261208234823"></script>
+<script src="projects-data.js?v=20261208235250"></script>
 <script>
 /* Project status. The baseline (projects-data.js) and every saved entry are encrypted: nothing readable is stored
    in this page, in that file, or in the Google Sheet behind it. The password opens the baseline, which carries the
@@ -205,17 +209,17 @@
   var CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
 
   function build() {
-    var list = $('list'); list.textContent = '';
+    var root = $('list'), list = null, area = null; root.textContent = '';
     DATA.projects.forEach(function (p) {
+      if (!list || (p.area || '') !== area) { area = p.area || ''; if (area) root.appendChild(el('div', 'glabel', area)); list = el('div', 'list'); root.appendChild(list); }
       var u = ui[p.id] = { sel: 'status', edit: false };
       var item = el('div', 'item'); item.id = p.id;
       var head = el('button', 'head'); head.type = 'button'; head.setAttribute('aria-expanded', 'false');
-      head.appendChild(el('span', 'name', p.name));
+      var tw = el('span', 'tw'); tw.appendChild(el('span', 'name', p.name)); if (p.where) tw.appendChild(el('span', 'where', p.where)); head.appendChild(tw);
       var st = el('span', 'stage'); u.dot = el('span', 'dot'); u.stage = el('span'); st.appendChild(u.dot); st.appendChild(u.stage); head.appendChild(st);
       head.insertAdjacentHTML('beforeend', CHEV);
       head.addEventListener('click', function () { toggle(p.id); });
       var fold = el('div', 'fold'), wrap = el('div'), body = el('div', 'body');
-      body.appendChild(el('p', 'where', p.where));
       var seg = el('div', 'seg'); seg.setAttribute('role', 'tablist'); u.tabs = {};
       SECTIONS.forEach(function (s) {
         var b = el('button', '', s.label); b.type = 'button'; b.setAttribute('role', 'tab');
