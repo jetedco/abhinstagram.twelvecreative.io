@@ -757,7 +757,7 @@ html.notes-off .post-notes { display: none; }
 
 /* Bar above the grid on the internal page: opens the project status page */
 .status-bar { display: flex; align-items: center; gap: 12px; margin: 4px 12px 12px; padding: 12px 14px; border-radius: 10px; background: #131715; color: #fff; text-decoration: none; font-size: 13px; line-height: 17px; }
-.status-bar b { flex: none; font-size: 14px; }
+.status-bar b { flex: 1; font-size: 14px; }
 .status-bar span { flex: 1; min-width: 0; color: rgba(255,255,255,.72); }
 .status-bar i { flex: none; font-style: normal; font-weight: 700; padding: 6px 12px; border-radius: 8px; background: #DB6A2B; }
 .status-bar[hidden] { display: none; }

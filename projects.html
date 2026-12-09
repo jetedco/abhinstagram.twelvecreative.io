@@ -2,121 +2,312 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>ABH · Project status</title>
+<title>ABH · Projects</title>
 <style>
-  :root { --ink:#131715; --lime:#E7E2D8; --plaster:#F3F0E9; --mar:#DB6A2B; --corten:#7A2F16; --line:#d9d3c6; --muted:#6b6f6c; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--plaster); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  header.top { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; padding: 14px 20px; display: flex; align-items: center; gap: 16px; }
-  header.top a { color: #fff; text-decoration: none; font-weight: 600; font-size: 13px; padding: 7px 12px; border-radius: 8px; background: rgba(255,255,255,.12); white-space: nowrap; }
-  header.top h1 { margin: 0; font-size: 17px; font-weight: 700; flex: 1; }
-  main { max-width: 1080px; margin: 0 auto; padding: 24px 20px 80px; }
-  .intro { margin: 0 0 8px; max-width: 760px; }
-  .warn { margin: 14px 0 22px; padding: 12px 14px; border-left: 4px solid var(--mar); background: #fff; max-width: 760px; font-size: 14px; }
-  nav.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
-  nav.jump a { text-decoration: none; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; font-size: 13px; font-weight: 600; }
-  nav.jump a:hover { border-color: var(--mar); color: var(--corten); }
-  section.project { background: #fff; border: 1px solid var(--line); border-radius: 12px; margin: 0 0 22px; overflow: hidden; scroll-margin-top: 70px; }
-  .p-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 18px; border-bottom: 1px solid var(--line); }
-  .p-head h2 { margin: 0; font-size: 21px; }
-  .p-head .where { color: var(--muted); font-size: 14px; }
-  .p-head .stage { margin-left: auto; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--lime); }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; }
-  .box { padding: 16px 18px; border-bottom: 1px solid var(--line); min-width: 0; }
-  .box:nth-child(odd) { border-right: 1px solid var(--line); }
-  .box h3 { margin: 0 0 4px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-  .box .help { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
-  .box ul { margin: 0; padding-left: 18px; }
-  .box li { margin: 0 0 5px; }
-  .box .empty { color: var(--muted); font-style: italic; margin: 0; }
-  .box.public h3 { color: #1f6b3a; } .box.public { background: #f4faf5; }
-  .box.hush h3 { color: var(--corten); } .box.hush { background: #fbf3ee; }
-  .update { padding: 16px 18px; background: var(--plaster); }
-  .update summary { cursor: pointer; font-weight: 700; font-size: 14px; }
-  .update label { display: block; margin: 14px 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-  .update textarea, .update input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; font: inherit; background: #fff; }
-  .update textarea { min-height: 74px; resize: vertical; }
-  .update .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
-  .update button { border: 0; border-radius: 8px; background: var(--mar); color: #fff; font: 700 14px/1 inherit; padding: 12px 18px; cursor: pointer; }
-  .update button:hover { background: var(--corten); }
-  .update .done { font-size: 13px; color: #1f6b3a; font-weight: 600; }
-  .asof { color: var(--muted); font-size: 12.5px; margin: 0 0 20px; }
-  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .box:nth-child(odd) { border-right: 0; } .p-head .stage { margin-left: 0; } }
-  .gate { max-width: 360px; margin: 12vh auto 0; padding: 0 20px; }
-  .gate form { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
-  .gate h2 { margin: 0 0 4px; font-size: 20px; } .gate p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
-  .gate input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 11px 12px; font: inherit; margin-bottom: 12px; }
-  .gate button { width: 100%; border: 0; border-radius: 8px; background: var(--mar); color: #fff; font: 700 15px/1 inherit; padding: 13px; cursor: pointer; }
-  .gate .gate-msg { margin: 12px 0 0; color: var(--corten); font-weight: 600; min-height: 18px; }
+  :root {
+    --bg: #f5f5f7; --card: #ffffff; --text: #1d1d1f; --sub: #6e6e73; --line: rgba(60, 60, 67, .13);
+    --fill: rgba(118, 118, 128, .12); --accent: #DB6A2B; --accent-2: #b9541d; --ok: #248a3d; --shadow: 0 1px 2px rgba(0, 0, 0, .04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --card: #1c1c1e; --text: #f5f5f7; --sub: #98989d; --line: rgba(84, 84, 88, .55); --fill: rgba(118, 118, 128, .26); --ok: #30d158; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.35 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  button { background: none; border: 0; padding: 0; cursor: pointer; }
   [hidden] { display: none !important; }
+
+  /* bar */
+  .bar { position: sticky; top: 0; z-index: 10; height: 48px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px;
+         background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+  .bar a, .bar button { color: var(--accent); text-decoration: none; font-size: 17px; padding: 8px; border-radius: 8px; display: inline-flex; align-items: center; gap: 2px; }
+  .bar svg { width: 20px; height: 20px; }
+  .spin svg { animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  main { max-width: 640px; margin: 0 auto; padding: 0 16px calc(48px + env(safe-area-inset-bottom)); }
+  h1 { margin: 6px 4px 18px; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -.4px; }
+
+  /* list */
+  .list { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
+  .item + .item { border-top: 1px solid var(--line); }
+  .head { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 16px; text-align: left; }
+  .head .name { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head .stage { flex: none; color: var(--sub); font-size: 15px; display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sub); opacity: .55; }
+  .dot.go { background: var(--ok); opacity: 1; } .dot.work { background: var(--accent); opacity: 1; }
+  .chev { flex: none; width: 14px; height: 14px; color: var(--sub); opacity: .6; transition: transform .25s ease; }
+  .item.open .chev { transform: rotate(90deg); }
+  .fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .28s ease; }
+  .item.open .fold { grid-template-rows: 1fr; }
+  .fold > div { overflow: hidden; }
+  .body { padding: 0 16px 16px; }
+  .where { margin: -6px 0 12px; color: var(--sub); font-size: 13px; }
+
+  /* segmented control */
+  .seg { display: grid; grid-template-columns: repeat(4, 1fr); padding: 2px; border-radius: 9px; background: var(--fill); }
+  .seg button { height: 30px; border-radius: 7px; font-size: 13px; font-weight: 500; color: var(--text); position: relative; }
+  .seg button[aria-selected="true"] { background: var(--card); font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 0 0 .5px rgba(0, 0, 0, .04); }
+  .seg button .has { position: absolute; top: 6px; right: 8px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+  .seg button[aria-selected="true"] .has { display: none; }
+
+  /* pane */
+  .pane { margin-top: 12px; }
+  .line { padding: 9px 0; font-size: 15px; line-height: 1.4; }
+  .line + .line { border-top: 1px solid var(--line); }
+  .none { padding: 9px 0; color: var(--sub); font-size: 15px; }
+  .meta { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; min-height: 32px; }
+  .meta .foot { color: var(--sub); font-size: 12px; }
+  .link { color: var(--accent); font-size: 15px; padding: 6px 0 6px 12px; }
+
+  /* edit */
+  textarea, .field { width: 100%; border: 0; outline: 0; border-radius: 10px; background: var(--fill); padding: 10px 12px; font-size: 15px; line-height: 1.4; }
+  textarea { display: block; min-height: 104px; resize: none; }
+  textarea:focus, .field:focus { box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, transparent); }
+  .rowf { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px; padding: 0 12px; height: 42px; border-radius: 10px; background: var(--fill); font-size: 15px; }
+  .rowf select { border: 0; outline: 0; background: transparent; text-align: right; color: var(--accent); max-width: 60%; -webkit-appearance: none; appearance: none; padding: 6px 0; }
+  .field.name { margin-top: 8px; height: 42px; }
+  .acts { display: flex; align-items: center; justify-content: flex-end; gap: 14px; margin-top: 10px; }
+  .acts .msg { margin-right: auto; font-size: 13px; color: var(--sub); }
+  .acts .msg.bad { color: #d70015; }
+  .pill { height: 34px; padding: 0 18px; border-radius: 17px; background: var(--accent); color: #fff; font-size: 15px; font-weight: 600; }
+  .pill:active { background: var(--accent-2); }
+  .pill[disabled] { opacity: .35; cursor: default; }
+  .note { margin: 14px 6px 0; color: var(--sub); font-size: 12px; text-align: center; min-height: 16px; }
+
+  /* gate */
+  .gate { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+  .gate form { width: 100%; max-width: 300px; text-align: center; }
+  .gate .lock { width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 16px; background: var(--card); box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center; color: var(--text); }
+  .gate .lock svg { width: 26px; height: 26px; }
+  .gate .inp { display: flex; align-items: center; background: var(--card); border-radius: 12px; padding: 0 6px 0 14px; height: 48px; box-shadow: var(--shadow); }
+  .gate input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 17px; }
+  .gate .go { width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; }
+  .gate .go svg { width: 16px; height: 16px; }
+  .gate .err { margin: 12px 0 0; font-size: 13px; color: #d70015; min-height: 18px; }
+  .shake { animation: shake .32s; }
+  @keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
 </style>
 </head>
 <body>
-<header class="top"><a href="./">Back to the feed</a><h1>ABH project status</h1></header>
-<div id="gate" class="gate"><form id="gateForm"><h2>Project status</h2><p>Internal page. Enter the password.</p><input id="gateInput" type="password" autocomplete="off" autofocus aria-label="Password"><button type="submit">Open</button><p id="gateMsg" class="gate-msg"></p></form></div>
-<main id="content" hidden>
-  <p class="intro">One card per project, with the same four sections: where it stands internally, what marketing should push, what can be said in public, and what stays confidential. The team fills in an update at the bottom of each card, copies it and sends it to Carlos, who updates the cards.</p>
-  <p class="asof" id="asof"></p>
-  <nav class="jump" id="jump"></nav>
-  <div id="cards"></div>
-</main>
+
+<div class="gate" id="gate">
+  <form id="gateForm" autocomplete="off">
+    <div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.600 0v2.700"/></svg></div>
+    <div class="inp" id="gateBox"><input id="gateInput" type="password" placeholder="Password" aria-label="Password" autofocus><button class="go" type="submit" aria-label="Unlock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <p class="err" id="gateMsg"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <div class="bar">
+    <a href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Feed</a>
+    <button id="refresh" type="button" aria-label="Refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.300 6"/><path d="M20 5v6h-6"/></svg></button>
+  </div>
+  <main>
+    <h1>Projects</h1>
+    <div class="list" id="list"></div>
+    <p class="note" id="note"></p>
+  </main>
+</div>
+
 <script src="projects-data.js"></script>
 <script>
-var DATA = null;
-
-function draw() {
-  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  document.getElementById("asof").textContent = "Last updated " + DATA.asof + ". Entries marked \"to confirm\" come from public sources and need the team's word.";
-  var jump = document.getElementById("jump"), cards = document.getElementById("cards");
-  DATA.projects.forEach(function (p) {
-    var a = el("a", "", p.name); a.href = "#" + p.id; jump.appendChild(a);
-    var sec = el("section", "project"); sec.id = p.id;
-    var head = el("div", "p-head"); head.appendChild(el("h2", "", p.name)); head.appendChild(el("span", "where", p.where)); head.appendChild(el("span", "stage", p.stage)); sec.appendChild(head);
-    var grid = el("div", "grid");
-    DATA.sections.forEach(function (s) {
-      var box = el("div", "box " + s.cls); box.appendChild(el("h3", "", s.title)); box.appendChild(el("p", "help", s.help));
-      var items = p[s.key] || [];
-      if (items.length) { var ul = el("ul"); items.forEach(function (t) { ul.appendChild(el("li", "", t)); }); box.appendChild(ul); }
-      else box.appendChild(el("p", "empty", "Nothing from the team yet."));
-      grid.appendChild(box);
-    });
-    sec.appendChild(grid);
-    var det = el("details", "update"); det.appendChild(el("summary", "", "Send an update for " + p.name));
-    var who = el("input"); who.placeholder = "Your name"; var l0 = el("label", "", "From"); det.appendChild(l0); det.appendChild(who);
-    var fields = DATA.sections.map(function (s) { det.appendChild(el("label", "", s.title)); var t = el("textarea"); t.placeholder = s.help; det.appendChild(t); return [s.title, t]; });
-    var row = el("div", "row"), btn = el("button", "", "Copy update"), done = el("span", "done"); btn.type = "button";
-    btn.addEventListener("click", function () {
-      var d = new Date(), text = "ABH PROJECT UPDATE\nProject: " + p.name + "\nFrom: " + (who.value.trim() || "(no name)") + "\nDate: " + d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) + "\n";
-      fields.forEach(function (f) { text += "\n" + f[0].toUpperCase() + ":\n" + (f[1].value.trim() || "(nothing new)") + "\n"; });
-      var ok = function () { done.textContent = "Copied. Paste it in a message to Carlos."; };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function () { window.prompt("Copy this update", text); });
-      else window.prompt("Copy this update", text);
-    });
-    row.appendChild(btn); row.appendChild(done); det.appendChild(row); sec.appendChild(det);
-    cards.appendChild(sec);
-  });
-}
-
-/* The data is stored encrypted (AES-GCM, key from the password with PBKDF2). Nothing readable is in this file or next to it. */
+/* Project status. The baseline (projects-data.js) and every saved entry are encrypted: nothing readable is stored
+   in this page, in that file, or in the Google Sheet behind it. The password opens the baseline, which carries the
+   key for the entries. Saving appends an encrypted row through a Google Form; reading takes the rows from its Sheet. */
 (function () {
-  var gate = document.getElementById("gate"), form = document.getElementById("gateForm"), input = document.getElementById("gateInput"), msg = document.getElementById("gateMsg");
-  function b64(sv) { var bin = atob(sv), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
-  function open(pw) {
-    var E = window.STATUS_ENC; if (!E) return Promise.reject(new Error("no data"));
-    return crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]).then(function (k) {
-      return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(E.salt), iterations: E.iter, hash: "SHA-256" }, k, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
-    }).then(function (key) { return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(E.iv) }, key, b64(E.ct)); })
-      .then(function (buf) { DATA = JSON.parse(new TextDecoder().decode(buf)); gate.hidden = true; document.getElementById("content").hidden = false; draw(); });
+  'use strict';
+  var SECTIONS = [
+    { key: 'status',   label: 'Status',    ph: 'Where it stands today. Next milestone.' },
+    { key: 'priority', label: 'Marketing', ph: 'What to push now, in order.' },
+    { key: 'public',   label: 'Public',    ph: 'Facts we can say.' },
+    { key: 'hush',     label: 'Private',   ph: 'What stays quiet for now.' }
+  ];
+  var STAGES = ['To confirm', 'Planned', 'Under construction', 'First phase built', 'Leasing', 'Selling', 'Completed'];
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  var DATA = null, KEY = null, state = {}, seen = {}, ui = {}, openId = null, busy = false;
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function b64d(s) { var bin = atob(s), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function b64e(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function toLines(t) { return String(t == null ? '' : t).split(/\r?\n/).map(function (l) { return l.replace(/^\s*[-•*·]\s*/, '').trim(); }).filter(Boolean); }
+  function get(k) { try { return localStorage.getItem(k) || ''; } catch (x) { return ''; } }
+  function put(k, v) { try { localStorage.setItem(k, v); } catch (x) {} }
+
+  /* ---------- crypto ---------- */
+  function unlock(pw) {
+    var E = window.STATUS_ENC; if (!E || !window.crypto || !crypto.subtle) return Promise.reject(new Error('unavailable'));
+    return crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveKey']).then(function (k) {
+      return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64d(E.salt), iterations: E.iter, hash: 'SHA-256' }, k, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    }).then(function (key) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(E.iv) }, key, b64d(E.ct)); })
+      .then(function (buf) { DATA = JSON.parse(dec.decode(buf)); return crypto.subtle.importKey('raw', b64d(DATA.store.key), 'AES-GCM', false, ['encrypt', 'decrypt']); })
+      .then(function (k) { KEY = k; });
   }
-  form.addEventListener("submit", function (e) {
-    e.preventDefault(); msg.textContent = "";
-    var pw = input.value;
-    open(pw).then(function () { try { sessionStorage.setItem("abh-status", pw); } catch (x) {} }, function () { msg.textContent = "That password did not open it."; input.select(); });
+  function seal(obj) {
+    var iv = crypto.getRandomValues(new Uint8Array(12));
+    return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, KEY, enc.encode(JSON.stringify(obj))).then(function (ct) { return 'v1.' + b64e(iv) + '.' + b64e(new Uint8Array(ct)); });
+  }
+  function unseal(s) {
+    var p = String(s || '').split('.'); if (p.length !== 3 || p[0] !== 'v1') return Promise.resolve(null);
+    var iv, ct; try { iv = b64d(p[1]); ct = b64d(p[2]); } catch (x) { return Promise.resolve(null); }
+    return crypto.subtle.decrypt({ name: 'AES-GCM', iv: iv }, KEY, ct).then(function (buf) { try { return JSON.parse(dec.decode(buf)); } catch (x) { return null; } }, function () { return null; });
+  }
+
+  /* ---------- store ---------- */
+  function fetchRows() {
+    var S = DATA.store, url = 'https://docs.google.com/spreadsheets/d/' + S.sheet + '/gviz/tq?tqx=out:json&headers=1&gid=' + S.gid + '&t=' + Date.now();
+    return fetch(url, { credentials: 'omit', cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('read'); return r.text(); }).then(function (t) {
+      var j = JSON.parse(t.slice(t.indexOf('(') + 1, t.lastIndexOf(')'))); if (j.status !== 'ok') throw new Error('read');
+      var out = []; (j.table.rows || []).forEach(function (r) { var c = (r.c || [])[1]; if (c && typeof c.v === 'string') out.push(c.v); }); return out;
+    });
+  }
+  function base() {
+    var s = {}; DATA.projects.forEach(function (p) {
+      var o = { stage: p.stage || 'To confirm', sec: {} };
+      SECTIONS.forEach(function (x) { o.sec[x.key] = { lines: (p[x.key] || []).slice(), by: '', at: '' }; });
+      s[p.id] = o;
+    }); return s;
+  }
+  function pull() {
+    return fetchRows().then(function (rows) { return Promise.all(rows.map(unseal)); }).then(function (list) {
+      var s = base(), ids = {};
+      list.forEach(function (r) {
+        if (!r || !s[r.p] || !s[r.p].sec[r.s]) return;
+        if (r.id) ids[r.id] = 1;
+        s[r.p].sec[r.s] = { lines: toLines(r.t), by: String(r.by || ''), at: String(r.at || '') };
+        if (typeof r.stage === 'string' && r.stage) s[r.p].stage = r.stage;
+      });
+      state = s; seen = ids;
+    });
+  }
+  function push(row) {
+    return seal(row).then(function (payload) {
+      var body = new URLSearchParams(); body.append(DATA.store.entry, payload);
+      return fetch(DATA.store.form, { method: 'POST', mode: 'no-cors', body: body });
+    }).then(function () {
+      var tries = 0;
+      return new Promise(function (resolve, reject) {
+        (function check() {
+          pull().then(function () { if (seen[row.id]) resolve(); else if (++tries >= 7) reject(new Error('unconfirmed')); else setTimeout(check, 1400); },
+                      function () { if (++tries >= 7) reject(new Error('unconfirmed')); else setTimeout(check, 1400); });
+        })();
+      });
+    });
+  }
+
+  /* ---------- view ---------- */
+  function dotClass(stage) { return /leas|sell|complet|built/i.test(stage) ? 'dot go' : /construction/i.test(stage) ? 'dot work' : 'dot'; }
+  function when(at) { var d = new Date(at); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); }
+  var CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+
+  function build() {
+    var list = $('list'); list.textContent = '';
+    DATA.projects.forEach(function (p) {
+      var u = ui[p.id] = { sel: 'status', edit: false };
+      var item = el('div', 'item'); item.id = p.id;
+      var head = el('button', 'head'); head.type = 'button'; head.setAttribute('aria-expanded', 'false');
+      head.appendChild(el('span', 'name', p.name));
+      var st = el('span', 'stage'); u.dot = el('span', 'dot'); u.stage = el('span'); st.appendChild(u.dot); st.appendChild(u.stage); head.appendChild(st);
+      head.insertAdjacentHTML('beforeend', CHEV);
+      head.addEventListener('click', function () { toggle(p.id); });
+      var fold = el('div', 'fold'), wrap = el('div'), body = el('div', 'body');
+      body.appendChild(el('p', 'where', p.where));
+      var seg = el('div', 'seg'); seg.setAttribute('role', 'tablist'); u.tabs = {};
+      SECTIONS.forEach(function (s) {
+        var b = el('button', '', s.label); b.type = 'button'; b.setAttribute('role', 'tab');
+        b.addEventListener('click', function () { if (u.edit) return; u.sel = s.key; paint(p.id); });
+        u.tabs[s.key] = b; seg.appendChild(b);
+      });
+      body.appendChild(seg);
+      u.pane = el('div', 'pane'); body.appendChild(u.pane);
+      wrap.appendChild(body); fold.appendChild(wrap); item.appendChild(head); item.appendChild(fold); list.appendChild(item);
+      u.item = item; u.head = head;
+    });
+    paintAll();
+  }
+  function toggle(id) {
+    if (openId && ui[openId].edit) return;
+    var next = openId === id ? null : id;
+    if (openId) { ui[openId].item.classList.remove('open'); ui[openId].head.setAttribute('aria-expanded', 'false'); }
+    openId = next;
+    if (next) { ui[next].item.classList.add('open'); ui[next].head.setAttribute('aria-expanded', 'true'); }
+  }
+  function paintAll() { DATA.projects.forEach(function (p) { paint(p.id); }); }
+  function paint(id) {
+    var u = ui[id], s = state[id]; if (!s) return;
+    u.stage.textContent = s.stage; u.dot.className = dotClass(s.stage);
+    SECTIONS.forEach(function (x) {
+      var b = u.tabs[x.key]; b.setAttribute('aria-selected', String(u.sel === x.key));
+      var mark = b.querySelector('.has'); if (mark) mark.remove();
+      if (s.sec[x.key].lines.length) b.appendChild(el('span', 'has'));
+    });
+    if (u.edit) return;                                   /* never redraw under someone who is typing */
+    var sec = s.sec[u.sel], pane = u.pane; pane.textContent = '';
+    if (sec.lines.length) sec.lines.forEach(function (t) { pane.appendChild(el('div', 'line', t)); });
+    else pane.appendChild(el('div', 'none', 'Nothing yet'));
+    var meta = el('div', 'meta');
+    meta.appendChild(el('span', 'foot', sec.at ? [when(sec.at), sec.by].filter(Boolean).join(' · ') : ''));
+    var edit = el('button', 'link', 'Edit'); edit.type = 'button'; edit.addEventListener('click', function () { startEdit(id); });
+    meta.appendChild(edit); pane.appendChild(meta);
+  }
+  function startEdit(id) {
+    var u = ui[id], s = state[id], key = u.sel, sec = s.sec[key], pane = u.pane, def = SECTIONS.filter(function (x) { return x.key === key; })[0];
+    u.edit = true; pane.textContent = '';
+    var ta = el('textarea'); ta.placeholder = def.ph; ta.value = sec.lines.join('\n'); pane.appendChild(ta);
+    function grow() { ta.style.height = 'auto'; ta.style.height = Math.max(104, ta.scrollHeight) + 'px'; }
+    var sel = null;
+    if (key === 'status') {
+      var row = el('label', 'rowf'); row.appendChild(el('span', '', 'Stage')); sel = el('select');
+      (STAGES.indexOf(s.stage) < 0 ? [s.stage].concat(STAGES) : STAGES).forEach(function (v) { var o = el('option', '', v); o.value = v; sel.appendChild(o); });
+      sel.value = s.stage; row.appendChild(sel); pane.appendChild(row);
+    }
+    var name = el('input', 'field name'); name.placeholder = 'Your name'; name.value = get('abh-status-name'); name.autocomplete = 'name';
+    if (!name.value) pane.appendChild(name);
+    var acts = el('div', 'acts'), msg = el('span', 'msg'), cancel = el('button', 'link', 'Cancel'), save = el('button', 'pill', 'Save');
+    cancel.type = 'button'; save.type = 'button'; save.disabled = true;
+    acts.appendChild(msg); acts.appendChild(cancel); acts.appendChild(save); pane.appendChild(acts);
+    function changed() { return toLines(ta.value).join('\n') !== sec.lines.join('\n') || (sel && sel.value !== s.stage); }
+    function check() { save.disabled = busy || !changed() || !name.value.trim(); }
+    ta.addEventListener('input', function () { grow(); check(); }); name.addEventListener('input', check); if (sel) sel.addEventListener('change', check);
+    cancel.addEventListener('click', function () { if (busy) return; u.edit = false; paint(id); });
+    save.addEventListener('click', function () {
+      if (save.disabled) return;
+      var who = name.value.trim(); put('abh-status-name', who);
+      var row = { v: 1, id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), p: id, s: key, t: toLines(ta.value).join('\n'), by: who, at: new Date().toISOString() };
+      if (sel) row.stage = sel.value;
+      busy = true; save.disabled = true; msg.className = 'msg'; msg.textContent = 'Saving…';
+      push(row).then(function () { busy = false; u.edit = false; paintAll(); flash('Saved'); },
+                     function () { busy = false; msg.className = 'msg bad'; msg.textContent = 'Not saved. Try again.'; check(); });
+    });
+    grow(); ta.focus(); try { ta.setSelectionRange(ta.value.length, ta.value.length); } catch (x) {}
+  }
+  var noteTimer = 0;
+  function flash(text) { var n = $('note'); n.textContent = text; clearTimeout(noteTimer); noteTimer = setTimeout(function () { n.textContent = ''; }, 2400); }
+  function refresh(quiet) {
+    if (busy) return Promise.resolve();
+    var btn = $('refresh'); btn.classList.add('spin');
+    return pull().then(function () { btn.classList.remove('spin'); paintAll(); if (!quiet) flash('Up to date'); },
+                       function () { btn.classList.remove('spin'); if (!quiet) flash('Could not refresh'); });
+  }
+
+  /* ---------- start ---------- */
+  function start() {
+    state = base(); $('gate').hidden = true; $('app').hidden = false; build();
+    refresh(true);
+    $('refresh').addEventListener('click', function () { refresh(false); });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(true); });
+  }
+  $('gateForm').addEventListener('submit', function (e) {
+    e.preventDefault(); var pw = $('gateInput').value, msg = $('gateMsg'), box = $('gateBox'); msg.textContent = '';
+    unlock(pw).then(function () { try { sessionStorage.setItem('abh-status', pw); } catch (x) {} start(); },
+                    function () { msg.textContent = 'Wrong password'; box.classList.remove('shake'); void box.offsetWidth; box.classList.add('shake'); $('gateInput').select(); });
   });
-  var saved = null; try { saved = sessionStorage.getItem("abh-status"); } catch (x) {}
-  if (saved) open(saved).catch(function () {});
+  var saved = null; try { saved = sessionStorage.getItem('abh-status'); } catch (x) {}
+  if (saved) unlock(saved).then(start, function () {});
 })();
 </script>
 </body>
