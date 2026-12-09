@@ -44,53 +44,29 @@
   .update .done { font-size: 13px; color: #1f6b3a; font-weight: 600; }
   .asof { color: var(--muted); font-size: 12.5px; margin: 0 0 20px; }
   @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .box:nth-child(odd) { border-right: 0; } .p-head .stage { margin-left: 0; } }
+  .gate { max-width: 360px; margin: 12vh auto 0; padding: 0 20px; }
+  .gate form { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+  .gate h2 { margin: 0 0 4px; font-size: 20px; } .gate p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+  .gate input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 11px 12px; font: inherit; margin-bottom: 12px; }
+  .gate button { width: 100%; border: 0; border-radius: 8px; background: var(--mar); color: #fff; font: 700 15px/1 inherit; padding: 13px; cursor: pointer; }
+  .gate .gate-msg { margin: 12px 0 0; color: var(--corten); font-weight: 600; min-height: 18px; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <header class="top"><a href="./">Back to the feed</a><h1>ABH project status</h1></header>
-<main>
-  <p class="intro">One card per project, with the same four sections: where it stands internally, what marketing should push, what can be said in public, and what stays confidential. The team fills in an update at the bottom of each card and sends it to Carlos.</p>
-  <p class="warn"><b>This page can be opened by anyone who has the address.</b> For that reason the confidential section shows nothing here. Write confidential notes in the update form: the form does not save or send anything by itself, it only copies your text so you can paste it in a message to Carlos.</p>
+<div id="gate" class="gate"><form id="gateForm"><h2>Project status</h2><p>Internal page. Enter the password.</p><input id="gateInput" type="password" autocomplete="off" autofocus aria-label="Password"><button type="submit">Open</button><p id="gateMsg" class="gate-msg"></p></form></div>
+<main id="content" hidden>
+  <p class="intro">One card per project, with the same four sections: where it stands internally, what marketing should push, what can be said in public, and what stays confidential. The team fills in an update at the bottom of each card, copies it and sends it to Carlos, who updates the cards.</p>
   <p class="asof" id="asof"></p>
   <nav class="jump" id="jump"></nav>
   <div id="cards"></div>
 </main>
+<script src="projects-data.js"></script>
 <script>
-var DATA = {
-  asof: "December 8, 2026",
-  sections: [
-    { key: "status",   cls: "",       title: "Internal status",        help: "Where the project really stands today: construction, permits, sales or leasing, next milestone and date." },
-    { key: "priority", cls: "",       title: "Marketing priorities",   help: "What marketing should push now, in order. Goal, audience, deadline." },
-    { key: "public",   cls: "public", title: "OK to say publicly",     help: "Facts that can appear in posts, captions and press." },
-    { key: "hush",     cls: "hush",   title: "Confidential",           help: "What must not be said or shown yet. Not displayed on this page." }
-  ],
-  projects: [
-    { id: "wyn-05", name: "Wyn 05", where: "3422 NW 5th Ave, Wynwood Norte", stage: "Completed",
-      public: ["25 rental apartments in a four-story building", "Completed in December 2025", "Leased in about two months (The Real Deal, July 30, 2026)"] },
-    { id: "wyn-ave", name: "Wyn Ave", where: "3332 NW 5th Ave, Wynwood Norte", stage: "Leasing",
-      public: ["Rental apartments over five retail spaces, designed by Modis Architects", "Broke ground in May 2024", "Roof event on November 3, 2026"],
-      status: ["To confirm with the team: number of apartments (44, 45 or 50 in different sources) and the leasing start date"] },
-    { id: "casa-wyn", name: "Casa Wyn", where: "355 NW 31st St, Wynwood Norte", stage: "To confirm",
-      public: ["24 condos, studios and one-bedrooms, designed by Modis Architects", "Groundbreaking on January 23, 2024"],
-      status: ["To confirm with the team: is the building finished, and how many homes are left"] },
-    { id: "w35", name: "W35", where: "319 NW 35th St, Wynwood Norte", stage: "To confirm",
-      public: ["24 rental apartments on five floors in press coverage, designed by Modis Architects"],
-      status: ["To confirm with the team: current stage"] },
-    { id: "wyn-01", name: "Wyn 01", where: "3333 NW 1st Ave, Wynwood Norte", stage: "Planned",
-      public: ["51 rental apartments planned"],
-      status: ["Any post that names Wyn 01 goes to ABH's counsel first"] },
-    { id: "wyn-02", name: "Wyn 02", where: "401 NW 34th St, Wynwood Norte", stage: "Planned",
-      public: ["45 rental apartments planned"],
-      status: ["Any post that names Wyn 02 goes to ABH's counsel first"] },
-    { id: "hollytown", name: "Hollytown Village", where: "Pierce Street, Hollywood, Florida", stage: "First phase built",
-      public: ["24 townhomes in two phases", "First phase built in 2025"],
-      status: ["To confirm with the team: homes delivered and the timing of the second phase"] },
-    { id: "aire", name: "Aire Residences", where: "9700 W Bay Harbor Dr, Bay Harbor Islands", stage: "To confirm",
-      public: ["Half-floor and full-floor residences with a private marina", "Bartroli Architecture designed it, MG3 Group is the general contractor"],
-      status: ["To confirm with the team: seven or eight residences, and whether the building is finished"] }
-  ]
-};
-(function () {
+var DATA = null;
+
+function draw() {
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   document.getElementById("asof").textContent = "Last updated " + DATA.asof + ". Entries marked \"to confirm\" come from public sources and need the team's word.";
   var jump = document.getElementById("jump"), cards = document.getElementById("cards");
@@ -101,9 +77,9 @@ var DATA = {
     var grid = el("div", "grid");
     DATA.sections.forEach(function (s) {
       var box = el("div", "box " + s.cls); box.appendChild(el("h3", "", s.title)); box.appendChild(el("p", "help", s.help));
-      var items = s.key === "hush" ? [] : (p[s.key] || []);
+      var items = p[s.key] || [];
       if (items.length) { var ul = el("ul"); items.forEach(function (t) { ul.appendChild(el("li", "", t)); }); box.appendChild(ul); }
-      else box.appendChild(el("p", "empty", s.key === "hush" ? "Kept off this page. Send it to Carlos with the form below." : "Nothing from the team yet."));
+      else box.appendChild(el("p", "empty", "Nothing from the team yet."));
       grid.appendChild(box);
     });
     sec.appendChild(grid);
@@ -121,6 +97,26 @@ var DATA = {
     row.appendChild(btn); row.appendChild(done); det.appendChild(row); sec.appendChild(det);
     cards.appendChild(sec);
   });
+}
+
+/* The data is stored encrypted (AES-GCM, key from the password with PBKDF2). Nothing readable is in this file or next to it. */
+(function () {
+  var gate = document.getElementById("gate"), form = document.getElementById("gateForm"), input = document.getElementById("gateInput"), msg = document.getElementById("gateMsg");
+  function b64(sv) { var bin = atob(sv), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
+  function open(pw) {
+    var E = window.STATUS_ENC; if (!E) return Promise.reject(new Error("no data"));
+    return crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveKey"]).then(function (k) {
+      return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(E.salt), iterations: E.iter, hash: "SHA-256" }, k, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+    }).then(function (key) { return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(E.iv) }, key, b64(E.ct)); })
+      .then(function (buf) { DATA = JSON.parse(new TextDecoder().decode(buf)); gate.hidden = true; document.getElementById("content").hidden = false; draw(); });
+  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); msg.textContent = "";
+    var pw = input.value;
+    open(pw).then(function () { try { sessionStorage.setItem("abh-status", pw); } catch (x) {} }, function () { msg.textContent = "That password did not open it."; input.select(); });
+  });
+  var saved = null; try { saved = sessionStorage.getItem("abh-status"); } catch (x) {}
+  if (saved) open(saved).catch(function () {});
 })();
 </script>
 </body>
