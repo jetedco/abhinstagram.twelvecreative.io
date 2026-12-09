@@ -750,3 +750,15 @@ html.notes-off .post-notes { display: none; }
 .ref-btn { flex: none; margin-left: auto; margin-right: 4px; padding: 6px 12px; border: 0; border-radius: 8px; background: #DB6A2B; color: #fff; font: 600 12px/16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; cursor: pointer; white-space: nowrap; max-width: 62%; overflow: hidden; text-overflow: ellipsis; }
 .ref-btn:hover { background: #7A2F16; }
 .ref-btn.is-done { background: #131715; }
+
+/* Link from the internal page to the project status page */
+.pill-link { margin-left: 10px; padding: 5px 10px; border-radius: 10px; background: #DB6A2B; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: .2px; }
+.pill-link:hover { background: #7A2F16; }
+
+/* Bar above the grid on the internal page: opens the project status page */
+.status-bar { display: flex; align-items: center; gap: 12px; margin: 4px 12px 12px; padding: 12px 14px; border-radius: 10px; background: #131715; color: #fff; text-decoration: none; font-size: 13px; line-height: 17px; }
+.status-bar b { flex: none; font-size: 14px; }
+.status-bar span { flex: 1; min-width: 0; color: rgba(255,255,255,.72); }
+.status-bar i { flex: none; font-style: normal; font-weight: 700; padding: 6px 12px; border-radius: 8px; background: #DB6A2B; }
+.status-bar[hidden] { display: none; }
+@media (max-width: 600px) { .status-bar span { display: none; } .status-bar b { flex: 1; } }

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ABH · Project status</title>
+<style>
+  :root { --ink:#131715; --lime:#E7E2D8; --plaster:#F3F0E9; --mar:#DB6A2B; --corten:#7A2F16; --line:#d9d3c6; --muted:#6b6f6c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--plaster); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header.top { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; padding: 14px 20px; display: flex; align-items: center; gap: 16px; }
+  header.top a { color: #fff; text-decoration: none; font-weight: 600; font-size: 13px; padding: 7px 12px; border-radius: 8px; background: rgba(255,255,255,.12); white-space: nowrap; }
+  header.top h1 { margin: 0; font-size: 17px; font-weight: 700; flex: 1; }
+  main { max-width: 1080px; margin: 0 auto; padding: 24px 20px 80px; }
+  .intro { margin: 0 0 8px; max-width: 760px; }
+  .warn { margin: 14px 0 22px; padding: 12px 14px; border-left: 4px solid var(--mar); background: #fff; max-width: 760px; font-size: 14px; }
+  nav.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+  nav.jump a { text-decoration: none; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; font-size: 13px; font-weight: 600; }
+  nav.jump a:hover { border-color: var(--mar); color: var(--corten); }
+  section.project { background: #fff; border: 1px solid var(--line); border-radius: 12px; margin: 0 0 22px; overflow: hidden; scroll-margin-top: 70px; }
+  .p-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 18px; border-bottom: 1px solid var(--line); }
+  .p-head h2 { margin: 0; font-size: 21px; }
+  .p-head .where { color: var(--muted); font-size: 14px; }
+  .p-head .stage { margin-left: auto; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: var(--lime); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; }
+  .box { padding: 16px 18px; border-bottom: 1px solid var(--line); min-width: 0; }
+  .box:nth-child(odd) { border-right: 1px solid var(--line); }
+  .box h3 { margin: 0 0 4px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  .box .help { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; }
+  .box ul { margin: 0; padding-left: 18px; }
+  .box li { margin: 0 0 5px; }
+  .box .empty { color: var(--muted); font-style: italic; margin: 0; }
+  .box.public h3 { color: #1f6b3a; } .box.public { background: #f4faf5; }
+  .box.hush h3 { color: var(--corten); } .box.hush { background: #fbf3ee; }
+  .update { padding: 16px 18px; background: var(--plaster); }
+  .update summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+  .update label { display: block; margin: 14px 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .update textarea, .update input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; font: inherit; background: #fff; }
+  .update textarea { min-height: 74px; resize: vertical; }
+  .update .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
+  .update button { border: 0; border-radius: 8px; background: var(--mar); color: #fff; font: 700 14px/1 inherit; padding: 12px 18px; cursor: pointer; }
+  .update button:hover { background: var(--corten); }
+  .update .done { font-size: 13px; color: #1f6b3a; font-weight: 600; }
+  .asof { color: var(--muted); font-size: 12.5px; margin: 0 0 20px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } .box:nth-child(odd) { border-right: 0; } .p-head .stage { margin-left: 0; } }
+</style>
+</head>
+<body>
+<header class="top"><a href="./">Back to the feed</a><h1>ABH project status</h1></header>
+<main>
+  <p class="intro">One card per project, with the same four sections: where it stands internally, what marketing should push, what can be said in public, and what stays confidential. The team fills in an update at the bottom of each card and sends it to Carlos.</p>
+  <p class="warn"><b>This page can be opened by anyone who has the address.</b> For that reason the confidential section shows nothing here. Write confidential notes in the update form: the form does not save or send anything by itself, it only copies your text so you can paste it in a message to Carlos.</p>
+  <p class="asof" id="asof"></p>
+  <nav class="jump" id="jump"></nav>
+  <div id="cards"></div>
+</main>
+<script>
+var DATA = {
+  asof: "December 8, 2026",
+  sections: [
+    { key: "status",   cls: "",       title: "Internal status",        help: "Where the project really stands today: construction, permits, sales or leasing, next milestone and date." },
+    { key: "priority", cls: "",       title: "Marketing priorities",   help: "What marketing should push now, in order. Goal, audience, deadline." },
+    { key: "public",   cls: "public", title: "OK to say publicly",     help: "Facts that can appear in posts, captions and press." },
+    { key: "hush",     cls: "hush",   title: "Confidential",           help: "What must not be said or shown yet. Not displayed on this page." }
+  ],
+  projects: [
+    { id: "wyn-05", name: "Wyn 05", where: "3422 NW 5th Ave, Wynwood Norte", stage: "Completed",
+      public: ["25 rental apartments in a four-story building", "Completed in December 2025", "Leased in about two months (The Real Deal, July 30, 2026)"] },
+    { id: "wyn-ave", name: "Wyn Ave", where: "3332 NW 5th Ave, Wynwood Norte", stage: "Leasing",
+      public: ["Rental apartments over five retail spaces, designed by Modis Architects", "Broke ground in May 2024", "Roof event on November 3, 2026"],
+      status: ["To confirm with the team: number of apartments (44, 45 or 50 in different sources) and the leasing start date"] },
+    { id: "casa-wyn", name: "Casa Wyn", where: "355 NW 31st St, Wynwood Norte", stage: "To confirm",
+      public: ["24 condos, studios and one-bedrooms, designed by Modis Architects", "Groundbreaking on January 23, 2024"],
+      status: ["To confirm with the team: is the building finished, and how many homes are left"] },
+    { id: "w35", name: "W35", where: "319 NW 35th St, Wynwood Norte", stage: "To confirm",
+      public: ["24 rental apartments on five floors in press coverage, designed by Modis Architects"],
+      status: ["To confirm with the team: current stage"] },
+    { id: "wyn-01", name: "Wyn 01", where: "3333 NW 1st Ave, Wynwood Norte", stage: "Planned",
+      public: ["51 rental apartments planned"],
+      status: ["Any post that names Wyn 01 goes to ABH's counsel first"] },
+    { id: "wyn-02", name: "Wyn 02", where: "401 NW 34th St, Wynwood Norte", stage: "Planned",
+      public: ["45 rental apartments planned"],
+      status: ["Any post that names Wyn 02 goes to ABH's counsel first"] },
+    { id: "hollytown", name: "Hollytown Village", where: "Pierce Street, Hollywood, Florida", stage: "First phase built",
+      public: ["24 townhomes in two phases", "First phase built in 2025"],
+      status: ["To confirm with the team: homes delivered and the timing of the second phase"] },
+    { id: "aire", name: "Aire Residences", where: "9700 W Bay Harbor Dr, Bay Harbor Islands", stage: "To confirm",
+      public: ["Half-floor and full-floor residences with a private marina", "Bartroli Architecture designed it, MG3 Group is the general contractor"],
+      status: ["To confirm with the team: seven or eight residences, and whether the building is finished"] }
+  ]
+};
+(function () {
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  document.getElementById("asof").textContent = "Last updated " + DATA.asof + ". Entries marked \"to confirm\" come from public sources and need the team's word.";
+  var jump = document.getElementById("jump"), cards = document.getElementById("cards");
+  DATA.projects.forEach(function (p) {
+    var a = el("a", "", p.name); a.href = "#" + p.id; jump.appendChild(a);
+    var sec = el("section", "project"); sec.id = p.id;
+    var head = el("div", "p-head"); head.appendChild(el("h2", "", p.name)); head.appendChild(el("span", "where", p.where)); head.appendChild(el("span", "stage", p.stage)); sec.appendChild(head);
+    var grid = el("div", "grid");
+    DATA.sections.forEach(function (s) {
+      var box = el("div", "box " + s.cls); box.appendChild(el("h3", "", s.title)); box.appendChild(el("p", "help", s.help));
+      var items = s.key === "hush" ? [] : (p[s.key] || []);
+      if (items.length) { var ul = el("ul"); items.forEach(function (t) { ul.appendChild(el("li", "", t)); }); box.appendChild(ul); }
+      else box.appendChild(el("p", "empty", s.key === "hush" ? "Kept off this page. Send it to Carlos with the form below." : "Nothing from the team yet."));
+      grid.appendChild(box);
+    });
+    sec.appendChild(grid);
+    var det = el("details", "update"); det.appendChild(el("summary", "", "Send an update for " + p.name));
+    var who = el("input"); who.placeholder = "Your name"; var l0 = el("label", "", "From"); det.appendChild(l0); det.appendChild(who);
+    var fields = DATA.sections.map(function (s) { det.appendChild(el("label", "", s.title)); var t = el("textarea"); t.placeholder = s.help; det.appendChild(t); return [s.title, t]; });
+    var row = el("div", "row"), btn = el("button", "", "Copy update"), done = el("span", "done"); btn.type = "button";
+    btn.addEventListener("click", function () {
+      var d = new Date(), text = "ABH PROJECT UPDATE\nProject: " + p.name + "\nFrom: " + (who.value.trim() || "(no name)") + "\nDate: " + d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" }) + "\n";
+      fields.forEach(function (f) { text += "\n" + f[0].toUpperCase() + ":\n" + (f[1].value.trim() || "(nothing new)") + "\n"; });
+      var ok = function () { done.textContent = "Copied. Paste it in a message to Carlos."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function () { window.prompt("Copy this update", text); });
+      else window.prompt("Copy this update", text);
+    });
+    row.appendChild(btn); row.appendChild(done); det.appendChild(row); sec.appendChild(det);
+    cards.appendChild(sec);
+  });
+})();
+</script>
+</body>
+</html>

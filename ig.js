@@ -767,6 +767,8 @@
     root.classList.add('notes-off');
     var pillEl = doc.getElementById('pill');
     if (pillEl) pillEl.hidden = true;
+    var barEl = doc.getElementById('statusBar');
+    if (barEl) barEl.hidden = true;
   } else {
     initNotes();
   }
