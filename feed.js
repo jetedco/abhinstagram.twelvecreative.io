@@ -98,18 +98,19 @@ window.FEED = {
    "caption": "Casa Wyn: the groundbreaking and the building today.\n\nThe groundbreaking was on January 23, 2024, at 355 NW 31st St in Wynwood Norte. Slide three shows the building in December 2026: three stories with a rooftop garden, walking distance from the Wynwood Arts District. 22 of the 24 homes are sold and two studios are available.\n\nEqual Housing Opportunity.\n\nCasa Wyn: el inicio de obra y el edificio hoy.\n\nEl inicio de obra fue el 23 de enero de 2024, en 355 NW 31st St, Wynwood Norte. La tercera imagen muestra el edificio en diciembre de 2026: tres pisos con jardín en la azotea, a poca distancia a pie del Wynwood Arts District. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
+    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof",
     "Names of the people in the photographs to confirm"
    ],
    "slides": [
     {
-     "src": "media/cwt-1-then.jpg",
+     "src": "media/g05-hard-hats.jpg",
      "kind": "image",
-     "alt": "cwt-1-then"
+     "alt": "g05-hard-hats"
     },
     {
-     "src": "media/cwt-2-remarks.jpg",
+     "src": "media/g08-hard-hats-table.jpg",
      "kind": "image",
-     "alt": "cwt-2-remarks"
+     "alt": "g08-hard-hats-table"
     },
     {
      "src": "media/cwt-3-today.jpg",
@@ -122,14 +123,9 @@ window.FEED = {
      "alt": "cwt-4-facts"
     },
     {
-     "src": "media/g05-hard-hats.jpg",
+     "src": "media/cwt-2-remarks.jpg",
      "kind": "image",
-     "alt": "g05-hard-hats"
-    },
-    {
-     "src": "media/g08-hard-hats-table.jpg",
-     "kind": "image",
-     "alt": "g08-hard-hats-table"
+     "alt": "cwt-2-remarks"
     }
    ]
   },
@@ -599,7 +595,9 @@ window.FEED = {
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condos, studios and one-bedrooms from 401 to 695 square feet, in a three-story building with a rooftop garden. Modis Architects designed it. 22 of the 24 homes are sold and two studios are available. Photographed in December 2026.\n\nEqual Housing Opportunity.\n\nCasa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condominios, estudios y unidades de un dormitorio de 401 a 695 pies cuadrados, en un edificio de tres pisos con jardín en la azotea. Diseño de Modis Architects. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. Fotografiado en diciembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [],
+   "notes": [
+    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof"
+   ],
    "slides": [
     {
      "src": "media/cwb-1-building.jpg",
@@ -770,7 +768,9 @@ window.FEED = {
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [],
+   "notes": [
+    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof"
+   ],
    "slides": [
     {
      "src": "media/s01-casa-wyn-two-left.jpg",
