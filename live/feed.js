@@ -9,7 +9,7 @@ window.FEED = {
    "Block by block. Cuadra por cuadra."
   ],
   "link": "abhre.com",
-  "avatar": "media/avatar.jpg?v=50bd2ebc",
+  "avatar": "media/avatar.jpg?v=36b9cdc6",
   "verified": false,
   "stats": {
    "posts": "0",
