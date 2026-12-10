@@ -764,17 +764,17 @@ window.FEED = {
   {
    "id": "casa-wyn-two-left",
    "kind": "image",
-   "thumb": "media/t/casa-wyn-two-left.jpg?v=de3cdd09",
+   "thumb": "media/t/casa-wyn-two-left.jpg?v=e050b36a",
    "date": "2027-03-05",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold.\n\nFor more information, email info@abhre.com or send us a DM.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas.\n\nPara más información, escribe a info@abhre.com o envíanos un mensaje directo.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold.\n\nFor more information, email info@abhre.com or send us a DM.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas.\n\nPara más información, escribe a info@abhre.com o envíanos un mensaje directo.",
    "pinned": false,
    "notes": [
     "The interior is a rendering, not a photograph: ABH to confirm it shows a Casa Wyn studio as built"
    ],
    "slides": [
     {
-     "src": "media/s01-casa-wyn-two-left.jpg?v=5d5ea8e3",
+     "src": "media/s01-casa-wyn-two-left.jpg?v=36d2f464",
      "kind": "image",
      "alt": "s01-casa-wyn-two-left"
     }
