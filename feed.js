@@ -764,17 +764,17 @@ window.FEED = {
   {
    "id": "casa-wyn-two-left",
    "kind": "image",
-   "thumb": "media/t/casa-wyn-two-left.jpg?v=df518b85",
+   "thumb": "media/t/casa-wyn-two-left.jpg?v=d329e361",
    "date": "2027-03-05",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
     "The interior is a rendering, not a photograph: ABH to confirm it shows a Casa Wyn studio as built"
    ],
    "slides": [
     {
-     "src": "media/s01-casa-wyn-two-left.jpg?v=62147ecd",
+     "src": "media/s01-casa-wyn-two-left.jpg?v=a721c28b",
      "kind": "image",
      "alt": "s01-casa-wyn-two-left"
     }
