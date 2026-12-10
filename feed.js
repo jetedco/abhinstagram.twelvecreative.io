@@ -36,7 +36,7 @@ window.FEED = {
   },
   {
    "title": "Casa Wyn",
-   "cover": "media/h-casa-wyn.jpg?v=5802366b"
+   "cover": "media/h-casa-wyn.jpg?v=3bf58876"
   },
   {
    "title": "Wyn Ave",
@@ -98,7 +98,7 @@ window.FEED = {
    "caption": "Casa Wyn: the groundbreaking and the building today.\n\nThe first slides are from the groundbreaking at 355 NW 31st St in Wynwood Norte. Slide three shows the building in December 2026: three stories with a rooftop garden, walking distance from the Wynwood Arts District. 22 of the 24 homes are sold and two studios are available. The last slide shows ABH leadership that day: Alexis Bogomolni and Valentín Martínez Carbonell.\n\nCasa Wyn: el inicio de obra y el edificio hoy.\n\nLas primeras imágenes son del inicio de obra en 355 NW 31st St, Wynwood Norte. La tercera muestra el edificio en diciembre de 2026: tres pisos con jardín en la azotea, a poca distancia a pie del Wynwood Arts District. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. La última imagen muestra al equipo directivo de ABH ese día: Alexis Bogomolni y Valentín Martínez Carbonell.",
    "pinned": false,
    "notes": [
-    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof",
+    "The building image is retouched and ABH must confirm it before posting: tree, utility pole and wires removed, the wall behind the tree rebuilt from the rendering, rooftop plants added",
     "Names of the people in the photographs to confirm"
    ],
    "slides": [
@@ -113,12 +113,12 @@ window.FEED = {
      "alt": "g08-hard-hats-table"
     },
     {
-     "src": "media/cwt-3-today.jpg?v=9d4453d6",
+     "src": "media/cwt-3-today.jpg?v=cfcdc179",
      "kind": "image",
      "alt": "cwt-3-today"
     },
     {
-     "src": "media/cwt-4-facts.jpg?v=484b0689",
+     "src": "media/cwt-4-facts.jpg?v=72a0d65c",
      "kind": "image",
      "alt": "cwt-4-facts"
     },
@@ -590,17 +590,17 @@ window.FEED = {
   {
    "id": "casa-wyn",
    "kind": "carousel",
-   "thumb": "media/t/casa-wyn.jpg?v=830004a7",
+   "thumb": "media/t/casa-wyn.jpg?v=f204c346",
    "date": "2027-03-22",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condos, studios and one-bedrooms from 401 to 695 square feet, in a three-story building with a rooftop garden. Modis Architects designed it. 22 of the 24 homes are sold and two studios are available. Photographed in December 2026.\n\nEqual Housing Opportunity.\n\nCasa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condominios, estudios y unidades de un dormitorio de 401 a 695 pies cuadrados, en un edificio de tres pisos con jardín en la azotea. Diseño de Modis Architects. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. Fotografiado en diciembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
-    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof"
+    "The building image is retouched and ABH must confirm it before posting: tree, utility pole and wires removed, the wall behind the tree rebuilt from the rendering, rooftop plants added"
    ],
    "slides": [
     {
-     "src": "media/cwb-1-building.jpg?v=555195e5",
+     "src": "media/cwb-1-building.jpg?v=f9ac94b6",
      "kind": "image",
      "alt": "cwb-1-building"
     },
@@ -763,17 +763,17 @@ window.FEED = {
   {
    "id": "casa-wyn-two-left",
    "kind": "image",
-   "thumb": "media/t/casa-wyn-two-left.jpg?v=45994f7c",
+   "thumb": "media/t/casa-wyn-two-left.jpg?v=c248d27f",
    "date": "2027-03-05",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
-    "The building photograph is retouched: utility pole and wires removed, greenery added on the roof"
+    "The building image is retouched and ABH must confirm it before posting: tree, utility pole and wires removed, the wall behind the tree rebuilt from the rendering, rooftop plants added"
    ],
    "slides": [
     {
-     "src": "media/s01-casa-wyn-two-left.jpg?v=9f3fcb62",
+     "src": "media/s01-casa-wyn-two-left.jpg?v=e7326f18",
      "kind": "image",
      "alt": "s01-casa-wyn-two-left"
     }
