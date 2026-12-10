@@ -187,9 +187,7 @@ window.FEED = {
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn, Wynwood Norte.\n\n24 condos at 355 NW 31st St, designed by Modis Architects. The three images are renderings: the building at night, the street front and the roof.\n\nEqual Housing Opportunity.\n\nCasa Wyn, Wynwood Norte.\n\n24 condominios en 355 NW 31st St, diseñados por Modis Architects. Las tres imágenes son renders: el edificio de noche, el frente y la azotea.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [
-    "Status to confirm with ABH"
-   ],
+   "notes": [],
    "slides": [
     {
      "src": "media/cwr-1-night.jpg",
@@ -597,32 +595,14 @@ window.FEED = {
    "thumb": "media/t/casa-wyn.jpg",
    "date": "2027-03-24",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Casa Wyn: the rendering, the first day and the building.\n\nSlide one is the rendering. Slide two is the groundbreaking on January 23, 2024. Slide three is the building at 355 NW 31st St today: 24 condos designed by Modis Architects.\n\nEqual Housing Opportunity.\n\nCasa Wyn: el render, el primer día y el edificio.\n\nLa primera imagen es el render. La segunda es el inicio de obra, el 23 de enero de 2024. La tercera es el edificio hoy, en 355 NW 31st St: 24 unidades diseñadas por Modis Architects.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "caption": "Casa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condos, studios and one-bedrooms from 401 to 695 square feet, in a three-story building with a rooftop garden. Modis Architects designed it. 22 of the 24 homes are sold and two studios are available. Photographed in December 2026.\n\nEqual Housing Opportunity.\n\nCasa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condominios, estudios y unidades de un dormitorio de 401 a 695 pies cuadrados, en un edificio de tres pisos con jardín en la azotea. Diseño de Modis Architects. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. Fotografiado en diciembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [
-    "Slide 4: missing photo, placeholder for now.",
-    "Status to confirm with ABH before posting"
-   ],
+   "notes": [],
    "slides": [
     {
-     "src": "media/cw-1-render.jpg",
+     "src": "media/cwb-1-building.jpg",
      "kind": "image",
-     "alt": "cw-1-render"
-    },
-    {
-     "src": "media/g01-casa-wyn.jpg",
-     "kind": "image",
-     "alt": "g01-casa-wyn"
-    },
-    {
-     "src": "media/ev-cw-speaker.jpg",
-     "kind": "image",
-     "alt": "ev-cw-speaker"
-    },
-    {
-     "src": "media/cw-3-exterior.jpg",
-     "kind": "image",
-     "alt": "cw-3-exterior"
+     "alt": "cwb-1-building"
     },
     {
      "src": "media/cw-4-facts.jpg",
@@ -703,19 +683,36 @@ window.FEED = {
    ]
   },
   {
-   "id": "casa-wyn-two-left",
-   "kind": "image",
-   "thumb": "media/t/casa-wyn-two-left.jpg",
+   "id": "wyn-01-02",
+   "kind": "carousel",
+   "thumb": "media/t/wyn-01-02.jpg",
    "date": "2027-03-15",
-   "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "location": "Wynwood Norte",
+   "caption": "Wyn 01 and Wyn 02, Wynwood Norte.\n\nTwo rental buildings designed by Modis Architects: 51 apartments at 3333 NW 1st Ave and 45 at 401 NW 34th St. Both images are renderings.\n\nEqual Housing Opportunity.\n\nWyn 01 y Wyn 02, Wynwood Norte.\n\nDos edificios de alquiler diseñados por Modis Architects: 51 departamentos en 3333 NW 1st Ave y 45 en 401 NW 34th St. Las dos imágenes son renders.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [],
+   "notes": [
+    "Needs sign-off before posting"
+   ],
    "slides": [
     {
-     "src": "media/s01-casa-wyn-two-left.jpg",
+     "src": "media/g15-wyn-01.jpg",
      "kind": "image",
-     "alt": "s01-casa-wyn-two-left"
+     "alt": "g15-wyn-01"
+    },
+    {
+     "src": "media/w12-2-wyn-02.jpg",
+     "kind": "image",
+     "alt": "w12-2-wyn-02"
+    },
+    {
+     "src": "media/m01-4-wyn01-wyn02.jpg",
+     "kind": "image",
+     "alt": "m01-4-wyn01-wyn02"
+    },
+    {
+     "src": "media/w12-3-facts.jpg",
+     "kind": "image",
+     "alt": "w12-3-facts"
     }
    ]
   },
@@ -764,36 +761,19 @@ window.FEED = {
    ]
   },
   {
-   "id": "wyn-01-02",
-   "kind": "carousel",
-   "thumb": "media/t/wyn-01-02.jpg",
+   "id": "casa-wyn-two-left",
+   "kind": "image",
+   "thumb": "media/t/casa-wyn-two-left.jpg",
    "date": "2027-03-08",
-   "location": "Wynwood Norte",
-   "caption": "Wyn 01 and Wyn 02, Wynwood Norte.\n\nTwo rental buildings designed by Modis Architects: 51 apartments at 3333 NW 1st Ave and 45 at 401 NW 34th St. Both images are renderings.\n\nEqual Housing Opportunity.\n\nWyn 01 y Wyn 02, Wynwood Norte.\n\nDos edificios de alquiler diseñados por Modis Architects: 51 departamentos en 3333 NW 1st Ave y 45 en 401 NW 34th St. Las dos imágenes son renders.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "location": "Casa Wyn, Wynwood Norte",
+   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [
-    "Needs sign-off before posting"
-   ],
+   "notes": [],
    "slides": [
     {
-     "src": "media/g15-wyn-01.jpg",
+     "src": "media/s01-casa-wyn-two-left.jpg",
      "kind": "image",
-     "alt": "g15-wyn-01"
-    },
-    {
-     "src": "media/w12-2-wyn-02.jpg",
-     "kind": "image",
-     "alt": "w12-2-wyn-02"
-    },
-    {
-     "src": "media/m01-4-wyn01-wyn02.jpg",
-     "kind": "image",
-     "alt": "m01-4-wyn01-wyn02"
-    },
-    {
-     "src": "media/w12-3-facts.jpg",
-     "kind": "image",
-     "alt": "w12-3-facts"
+     "alt": "s01-casa-wyn-two-left"
     }
    ]
   },
