@@ -36,7 +36,7 @@ window.FEED = {
   },
   {
    "title": "Casa Wyn",
-   "cover": "media/h-casa-wyn.jpg?v=5b93086a"
+   "cover": "media/h-casa-wyn.jpg?v=e27fa6df"
   },
   {
    "title": "Wyn Ave",
@@ -113,7 +113,7 @@ window.FEED = {
      "alt": "g08-hard-hats-table"
     },
     {
-     "src": "media/cwt-3-today.jpg?v=79e44de8",
+     "src": "media/cwt-3-today.jpg?v=2c15682f",
      "kind": "image",
      "alt": "cwt-3-today"
     },
@@ -590,7 +590,7 @@ window.FEED = {
   {
    "id": "casa-wyn",
    "kind": "carousel",
-   "thumb": "media/t/casa-wyn.jpg?v=f0ee795a",
+   "thumb": "media/t/casa-wyn.jpg?v=124f62ec",
    "date": "2027-03-22",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Casa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condos, studios and one-bedrooms from 401 to 695 square feet, in a three-story building with a rooftop garden. Modis Architects designed it. 22 of the 24 homes are sold and two studios are available. Photographed in December 2026.\n\nEqual Housing Opportunity.\n\nCasa Wyn, 355 NW 31st St, Wynwood Norte.\n\n24 condominios, estudios y unidades de un dormitorio de 401 a 695 pies cuadrados, en un edificio de tres pisos con jardín en la azotea. Diseño de Modis Architects. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. Fotografiado en diciembre de 2026.\n\nIgualdad de Oportunidad en la Vivienda.",
@@ -600,7 +600,7 @@ window.FEED = {
    ],
    "slides": [
     {
-     "src": "media/cwb-1-building.jpg?v=c62faf68",
+     "src": "media/cwb-1-building.jpg?v=79330023",
      "kind": "image",
      "alt": "cwb-1-building"
     },
@@ -763,17 +763,17 @@ window.FEED = {
   {
    "id": "casa-wyn-two-left",
    "kind": "image",
-   "thumb": "media/t/casa-wyn-two-left.jpg?v=948b6d07",
+   "thumb": "media/t/casa-wyn-two-left.jpg?v=5932c47b",
    "date": "2027-03-05",
    "location": "Casa Wyn, Wynwood Norte",
    "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
-    "The building image is retouched and ABH must confirm it before posting: tree, utility pole and wires removed, the wall behind the tree rebuilt from the rendering, tree shadows removed, rooftop plants and the roof canopy added from the rendering"
+    "The interior is a rendering, not a photograph: ABH to confirm it shows a Casa Wyn studio as built"
    ],
    "slides": [
     {
-     "src": "media/s01-casa-wyn-two-left.jpg?v=ce8a7722",
+     "src": "media/s01-casa-wyn-two-left.jpg?v=dbfe7a3d",
      "kind": "image",
      "alt": "s01-casa-wyn-two-left"
     }
