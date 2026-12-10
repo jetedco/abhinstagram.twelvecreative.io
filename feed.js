@@ -95,36 +95,41 @@ window.FEED = {
    "thumb": "media/t/casa-wyn-groundbreaking.jpg",
    "date": "2027-05-05",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Casa Wyn groundbreaking, January 23, 2024.\n\nPhotographs from the first day on site at 355 NW 31st St in Wynwood Norte. South Florida Agent Magazine covered the day.\n\nInicio de obra de Casa Wyn, 23 de enero de 2024.\n\nFotos del primer día de obra en 355 NW 31st St, Wynwood Norte. South Florida Agent Magazine cubrió la jornada.",
+   "caption": "Casa Wyn: the groundbreaking and the building today.\n\nThe groundbreaking was on January 23, 2024, at 355 NW 31st St in Wynwood Norte. Slide three shows the building in December 2026: three stories with a rooftop garden, walking distance from the Wynwood Arts District. 22 of the 24 homes are sold and two studios are available.\n\nEqual Housing Opportunity.\n\nCasa Wyn: el inicio de obra y el edificio hoy.\n\nEl inicio de obra fue el 23 de enero de 2024, en 355 NW 31st St, Wynwood Norte. La tercera imagen muestra el edificio en diciembre de 2026: tres pisos con jardín en la azotea, a poca distancia a pie del Wynwood Arts District. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
-    "Names and roles of the people on the first slide to confirm"
+    "Names of the people in the photographs to confirm"
    ],
    "slides": [
+    {
+     "src": "media/cwt-1-then.jpg",
+     "kind": "image",
+     "alt": "cwt-1-then"
+    },
+    {
+     "src": "media/cwt-2-remarks.jpg",
+     "kind": "image",
+     "alt": "cwt-2-remarks"
+    },
+    {
+     "src": "media/cwt-3-today.jpg",
+     "kind": "image",
+     "alt": "cwt-3-today"
+    },
+    {
+     "src": "media/cwt-4-facts.jpg",
+     "kind": "image",
+     "alt": "cwt-4-facts"
+    },
     {
      "src": "media/g05-hard-hats.jpg",
      "kind": "image",
      "alt": "g05-hard-hats"
     },
     {
-     "src": "media/g04-shovels.jpg",
-     "kind": "image",
-     "alt": "g04-shovels"
-    },
-    {
      "src": "media/g08-hard-hats-table.jpg",
      "kind": "image",
      "alt": "g08-hard-hats-table"
-    },
-    {
-     "src": "media/g09-shovels-sand.jpg",
-     "kind": "image",
-     "alt": "g09-shovels-sand"
-    },
-    {
-     "src": "media/cwg-6-press.jpg",
-     "kind": "image",
-     "alt": "cwg-6-press"
     }
    ]
   },
@@ -262,7 +267,7 @@ window.FEED = {
    "caption": "Where four projects stand.\n\nWyn 05 is completed and leased. Wyn Ave opened for leasing in November 2026. Casa Wyn has 24 homes on NW 31st St, and Aire Residences is on the water in Bay Harbor Islands. One slide for each.\n\nEqual Housing Opportunity.\n\nCómo están cuatro proyectos.\n\nWyn 05 está terminado y alquilado. Wyn Ave empezó a alquilarse en noviembre de 2026. Casa Wyn tiene 24 unidades sobre NW 31st St y Aire Residences está sobre el agua en Bay Harbor Islands. Una imagen para cada uno.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
    "notes": [
-    "Statuses of Casa Wyn and Aire Residences to confirm with ABH before posting"
+    "Status of Aire Residences to confirm with ABH before posting"
    ],
    "slides": [
     {
@@ -703,12 +708,9 @@ window.FEED = {
    "thumb": "media/t/casa-wyn-two-left.jpg",
    "date": "2027-03-15",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Two homes are still available at Casa Wyn.\n\nStudios and one-bedrooms at 355 NW 31st St in Wynwood Norte. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos unidades disponibles en Casa Wyn.\n\nMonoambientes y departamentos de un dormitorio en 355 NW 31st St, Wynwood Norte. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
+   "caption": "Two studios are still available at Casa Wyn.\n\n22 of the 24 homes at 355 NW 31st St in Wynwood Norte are sold. The building allows short-term rentals.\n\nEqual Housing Opportunity.\n\nQuedan dos estudios disponibles en Casa Wyn.\n\n22 de las 24 unidades de 355 NW 31st St, Wynwood Norte, están vendidas. El edificio permite alquileres temporarios.\n\nIgualdad de Oportunidad en la Vivienda.",
    "pinned": false,
-   "notes": [
-    "The photograph on this sheet is missing",
-    "Availability and status to confirm with ABH"
-   ],
+   "notes": [],
    "slides": [
     {
      "src": "media/s01-casa-wyn-two-left.jpg",
@@ -1308,8 +1310,7 @@ window.FEED = {
    "caption": "The first shovel went in on January 23, 2024.\n\nThree of the team at the Casa Wyn groundbreaking, at 355 NW 31st St. Casa Wyn has 24 homes, designed with Modis Architects. The image behind them is the rendering.\n\nLa primera palada fue el 23 de enero de 2024.\n\nTres integrantes del equipo en el inicio de obra de Casa Wyn, en 355 NW 31st St. Casa Wyn tiene 24 unidades, diseñadas junto a Modis Architects. La imagen de fondo es el render.",
    "pinned": false,
    "notes": [
-    "Names to confirm",
-    "Status of Casa Wyn to confirm"
+    "Names to confirm"
    ],
    "slides": [
     {
