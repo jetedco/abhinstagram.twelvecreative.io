@@ -95,11 +95,12 @@ window.FEED = {
    "thumb": "media/t/casa-wyn-groundbreaking.jpg?v=11b84ab2",
    "date": "2027-05-03",
    "location": "Casa Wyn, Wynwood Norte",
-   "caption": "Casa Wyn: the groundbreaking and the building today.\n\nThe first slides are from the groundbreaking at 355 NW 31st St in Wynwood Norte. Slide three shows the building in December 2026: three stories with a rooftop garden, walking distance from the Wynwood Arts District. 22 of the 24 homes are sold and two studios are available. The last slide shows ABH leadership that day: Alexis Bogomolni and Valentín Martínez Carbonell.\n\nCasa Wyn: el inicio de obra y el edificio hoy.\n\nLas primeras imágenes son del inicio de obra en 355 NW 31st St, Wynwood Norte. La tercera muestra el edificio en diciembre de 2026: tres pisos con jardín en la azotea, a poca distancia a pie del Wynwood Arts District. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. La última imagen muestra al equipo directivo de ABH ese día: Alexis Bogomolni y Valentín Martínez Carbonell.",
+   "caption": "Casa Wyn: the groundbreaking and the building today.\n\nThe first slides are from the groundbreaking at 355 NW 31st St in Wynwood Norte. Slide three shows the building in December 2026: three stories with a rooftop garden, walking distance from the Wynwood Arts District and the planned Carnegie Mellon University campus. 22 of the 24 homes are sold and two studios are available. The last slide shows ABH leadership that day: Alexis Bogomolni and Valentín Martínez Carbonell.\n\nCasa Wyn: el inicio de obra y el edificio hoy.\n\nLas primeras imágenes son del inicio de obra en 355 NW 31st St, Wynwood Norte. La tercera muestra el edificio en diciembre de 2026: tres pisos con jardín en la azotea, a poca distancia a pie del Wynwood Arts District y del campus que Carnegie Mellon University planea en Wynwood. 22 de las 24 unidades están vendidas y quedan dos estudios disponibles. La última imagen muestra al equipo directivo de ABH ese día: Alexis Bogomolni y Valentín Martínez Carbonell.",
    "pinned": false,
    "notes": [
     "The building image is retouched and ABH must confirm it before posting: tree, utility pole and wires removed, the wall behind the tree rebuilt from the rendering, tree shadows removed, rooftop plants and the roof canopy added from the rendering",
-    "Names of the people in the photographs to confirm"
+    "Names of the people in the photographs to confirm",
+    "Carnegie Mellon campus: announced 2026-09-30 for a 35 acre site in Wynwood, subject to approvals, construction from 2027. ABH to confirm it is walking distance from Casa Wyn"
    ],
    "slides": [
     {
@@ -118,7 +119,7 @@ window.FEED = {
      "alt": "cwt-3-today"
     },
     {
-     "src": "media/cwt-4-facts.jpg?v=9b85c1e4",
+     "src": "media/cwt-4-facts.jpg?v=ed51a048",
      "kind": "image",
      "alt": "cwt-4-facts"
     },
